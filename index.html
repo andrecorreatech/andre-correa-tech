@@ -73,12 +73,21 @@
 
     .links a:hover { color: var(--blue-light); }
 
-    .hero {
-      padding: 105px 0;
-      background:
-        radial-gradient(ellipse at 80% 35%, #103866 0%, transparent 45%),
-        linear-gradient(135deg, #080b12, #101a2b);
-    }
+    
+.hero {
+  padding: 105px 0;
+  background-image:
+    linear-gradient(90deg,
+      rgba(8, 11, 18, 0.96) 0%,
+      rgba(8, 11, 18, 0.78) 48%,
+      rgba(8, 11, 18, 0.12) 100%
+    ),
+    url('banner-andre-correa-tech.webp');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
 
     .tag {
       color: var(--blue-light);
