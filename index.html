@@ -6,324 +6,86 @@
   <meta name="description" content="Andre Correa Tech — hardware, ofertas selecionadas e assistência técnica. Seu mundo tech em boas mãos!">
   <meta name="theme-color" content="#080b12">
   <title>Andre Correa Tech | Seu mundo tech em boas mãos!</title>
-
   <style>
-    :root {
-      --bg: #080b12;
-      --surface: #101725;
-      --surface-2: #0d1421;
-      --blue: #168cff;
-      --blue-light: #50b4ff;
-      --white: #f4f7fc;
-      --muted: #9ba9bd;
-      --border: #202d40;
-    }
-
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      background: var(--bg);
-      color: var(--white);
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { width: min(1120px, 90%); margin: auto; }
-
-    header {
-      background: rgba(11, 16, 27, .96);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 10;
-      backdrop-filter: blur(12px);
-    }
-    nav {
-      min-height: 76px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-    .logo { font-size: 21px; font-weight: 800; letter-spacing: -1px; }
-    .logo span { color: var(--blue-light); }
-    .links { display: flex; gap: 22px; color: var(--muted); font-size: 14px; }
-    .links a:hover { color: var(--blue-light); }
-
-    .hero {
-      padding: 105px 0;
-      background-image:
-        linear-gradient(90deg, rgba(8,11,18,.97) 0%, rgba(8,11,18,.82) 48%, rgba(8,11,18,.18) 100%),
-        url('banner-andre-correa-tech.webp');
-      background-position: center;
-      background-size: cover;
-      background-repeat: no-repeat;
-    }
-    .tag {
-      color: var(--blue-light);
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-    .hero h1 {
-      font-size: clamp(38px, 6vw, 66px);
-      line-height: 1.12;
-      max-width: 760px;
-      margin: 20px 0;
-    }
-    .hero h1 span { color: var(--blue-light); }
-    .hero p { max-width: 580px; color: var(--muted); font-size: 17px; margin-bottom: 30px; }
-
-    .button {
-      display: inline-block;
-      padding: 13px 22px;
-      border-radius: 7px;
-      background: var(--blue);
-      color: white;
-      font-weight: bold;
-      transition: .2s;
-      border: 1px solid var(--blue);
-    }
-    .button:hover { background: var(--blue-light); border-color: var(--blue-light); transform: translateY(-2px); }
-    .button-outline { background: transparent; border-color: var(--blue); margin-left: 10px; }
-
-    section { padding: 75px 0; scroll-margin-top: 82px; }
-    .section-title { font-size: 32px; margin-bottom: 10px; }
-    .section-description { color: var(--muted); margin-bottom: 35px; max-width: 720px; }
-    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-
-    .card, .product-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      transition: .2s;
-      overflow: hidden;
-    }
-    .card { padding: 25px; }
-    .card:hover, .product-card:hover { border-color: var(--blue); transform: translateY(-4px); }
-    .card-icon { font-size: 32px; margin-bottom: 14px; }
-    .card h3, .product-info h3 { margin-bottom: 9px; }
-    .card p, .product-info p { color: var(--muted); font-size: 14px; margin-bottom: 18px; }
-    .card a { color: var(--blue-light); font-weight: bold; font-size: 14px; }
-
-    .highlight {
-      background: var(--surface-2);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .product-visual {
-      min-height: 155px;
-      display: grid;
-      place-items: center;
-      background:
-        radial-gradient(circle at 50% 45%, rgba(22,140,255,.22), transparent 58%),
-        linear-gradient(135deg, #111e31, #0b111c);
-      border-bottom: 1px solid var(--border);
-      font-size: 58px;
-    }
-    .product-info { padding: 22px; }
-    .product-label {
-      display: inline-block;
-      color: var(--blue-light);
-      border: 1px solid rgba(80,180,255,.35);
-      background: rgba(22,140,255,.10);
-      border-radius: 30px;
-      padding: 4px 10px;
-      font-size: 11px;
-      font-weight: bold;
-      margin-bottom: 12px;
-    }
-    .product-info .button { font-size: 13px; padding: 10px 15px; }
-    .notice {
-      background: #101e32;
-      border: 1px solid #174b7c;
-      border-radius: 10px;
-      padding: 22px;
-      color: var(--muted);
-      margin-top: 24px;
-    }
-    .notice strong { color: white; }
-
-    .contact {
-      text-align: center;
-      background: radial-gradient(ellipse at center, #102d50, #080b12 70%);
-    }
-    .contact p { color: var(--muted); margin: 15px auto 25px; max-width: 560px; }
-    footer {
-      padding: 25px 0;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    @media (max-width: 760px) {
-      nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
-      .links { width: 100%; gap: 16px; overflow-x: auto; padding-bottom: 4px; white-space: nowrap; }
-      .grid { grid-template-columns: 1fr; }
-      .hero { padding: 75px 0; }
-      .button-outline { margin: 12px 0 0; }
-      .section-title { font-size: 28px; }
-    }
+    :root{--bg:#080b12;--surface:#101725;--surface-2:#0d1421;--blue:#168cff;--blue-light:#50b4ff;--white:#f4f7fc;--muted:#9ba9bd;--border:#202d40}
+    *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.container{width:min(1120px,90%);margin:auto}
+    header{background:rgba(11,16,27,.96);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10;backdrop-filter:blur(12px)}nav{min-height:76px;display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{font-size:21px;font-weight:800;letter-spacing:-1px}.logo span{color:var(--blue-light)}.links{display:flex;gap:20px;color:var(--muted);font-size:14px}.links a{display:inline-flex;align-items:center;gap:7px;transition:.2s}.links a:hover{color:var(--blue-light)}
+    .icon{width:22px;height:22px;display:inline-block;flex:none;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.nav-icon{width:16px;height:16px;color:var(--blue-light)}.card-icon{width:42px;height:42px;color:var(--blue-light);margin-bottom:16px;filter:drop-shadow(0 0 9px rgba(22,140,255,.28))}.product-icon{width:66px;height:66px;color:var(--blue-light);filter:drop-shadow(0 0 14px rgba(22,140,255,.35))}.button-icon{width:17px;height:17px;vertical-align:-3px;margin-right:7px}
+    .hero{padding:105px 0;background-image:linear-gradient(90deg,rgba(8,11,18,.97) 0%,rgba(8,11,18,.82) 48%,rgba(8,11,18,.18) 100%),url('banner-andre-correa-tech.webp');background-position:center;background-size:cover;background-repeat:no-repeat}.tag{color:var(--blue-light);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.12;max-width:760px;margin:20px 0}.hero h1 span{color:var(--blue-light)}.hero p{max-width:580px;color:var(--muted);font-size:17px;margin-bottom:30px}
+    .button{display:inline-block;padding:13px 22px;border-radius:7px;background:var(--blue);color:white;font-weight:bold;transition:.2s;border:1px solid var(--blue)}.button:hover{background:var(--blue-light);border-color:var(--blue-light);transform:translateY(-2px)}.button-outline{background:transparent;border-color:var(--blue);margin-left:10px}
+    section{padding:75px 0;scroll-margin-top:82px}.section-title{font-size:32px;margin-bottom:10px}.section-description{color:var(--muted);margin-bottom:35px;max-width:720px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card,.product-card{background:var(--surface);border:1px solid var(--border);border-radius:12px;transition:.2s;overflow:hidden}.card{padding:25px}.card:hover,.product-card:hover{border-color:var(--blue);transform:translateY(-4px)}.card h3,.product-info h3{margin-bottom:9px}.card p,.product-info p{color:var(--muted);font-size:14px;margin-bottom:18px}.card a:not(.button){color:var(--blue-light);font-weight:bold;font-size:14px}
+    .highlight{background:var(--surface-2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}.product-visual{min-height:155px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgba(22,140,255,.22),transparent 58%),linear-gradient(135deg,#111e31,#0b111c);border-bottom:1px solid var(--border)}.product-info{padding:22px}.product-label{display:inline-block;color:var(--blue-light);border:1px solid rgba(80,180,255,.35);background:rgba(22,140,255,.10);border-radius:30px;padding:4px 10px;font-size:11px;font-weight:bold;margin-bottom:12px}.product-info .button{font-size:13px;padding:10px 15px}.notice{background:#101e32;border:1px solid #174b7c;border-radius:10px;padding:22px;color:var(--muted);margin-top:24px}.notice strong{color:white}
+    .contact{text-align:center;background:radial-gradient(ellipse at center,#102d50,#080b12 70%)}.contact p{color:var(--muted);margin:15px auto 25px;max-width:560px}footer{padding:25px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:13px}
+    @media(max-width:760px){nav{padding:14px 0;align-items:flex-start;flex-direction:column}.links{width:100%;gap:16px;overflow-x:auto;padding-bottom:4px;white-space:nowrap}.grid{grid-template-columns:1fr}.hero{padding:75px 0}.button-outline{margin:12px 0 0}.section-title{font-size:28px}}
   </style>
 </head>
-
 <body>
-  <header>
-    <div class="container">
-      <nav>
-        <a href="#inicio" class="logo">ANDRE CORREA <span>TECH.</span></a>
-        <div class="links">
-          <a href="#inicio">Início</a>
-          <a href="#hardware">Hardware</a>
-          <a href="#ofertas">Ofertas</a>
-          <a href="#servicos">Serviços</a>
-          <a href="#contato">Contato</a>
-        </div>
-      </nav>
+  <!-- Biblioteca de ícones vetoriais: todos no mesmo traço e na identidade azul da marca. -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3z"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8m-4-5v5"/></symbol>
+    <symbol id="i-gpu" viewBox="0 0 24 24"><rect x="2" y="5" width="17" height="14" rx="2"/><circle cx="10.5" cy="12" r="4"/><path d="M19 10h3v4h-3M5 19v2m10-2v2"/></symbol>
+    <symbol id="i-memory" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 9h3v6H7zm7 0h3v6h-3zM6 18v3m4-3v3m4-3v3m4-3v3"/></symbol>
+    <symbol id="i-drive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 8h10M7 12h.01M11 12h.01M15 12h.01M7 16h10"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18a2.1 2.1 0 0 0 3 3l5.3-5.3a5 5 0 0 0 6.4-6.4L14 13l-3-3z"/><path d="m19 3 2 2-5 5-2-2z"/></symbol>
+    <symbol id="i-pc" viewBox="0 0 24 24"><rect x="3" y="3" width="13" height="18" rx="2"/><path d="M7 7h5m-5 4h5m-5 4h2m10-8h2v12h-6V7h4z"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M4.5 16.5c-1.5 1.3-2 4.5-2 4.5s3.2-.5 4.5-2c.7-.8.7-2 0-2.5s-1.7-.7-2.5 0Z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.5C14 4 19 3 21 3c0 2-1 7-5.5 10a22 22 0 0 1-3.5 2Z"/><path d="M9 12H4s.5-3 3-4h4m1 7v5s3-.5 4-3v-4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+  </svg>
+  <header><div class="container"><nav>
+    <a href="#inicio" class="logo">ANDRE CORREA <span>TECH.</span></a>
+    <div class="links">
+      <a href="#inicio"><svg class="icon nav-icon"><use href="#i-home"/></svg>Início</a>
+      <a href="#hardware"><svg class="icon nav-icon"><use href="#i-cpu"/></svg>Hardware</a>
+      <a href="#ofertas"><svg class="icon nav-icon"><use href="#i-tag"/></svg>Ofertas</a>
+      <a href="#servicos"><svg class="icon nav-icon"><use href="#i-wrench"/></svg>Serviços</a>
+      <a href="#contato"><svg class="icon nav-icon"><use href="#i-message"/></svg>Contato</a>
     </div>
-  </header>
-
+  </nav></div></header>
   <main>
-    <section class="hero" id="inicio">
-      <div class="container">
-        <span class="tag">Tecnologia • Hardware • Inovação</span>
-        <h1>Tecnologia certa.<br><span>Escolhas inteligentes.</span></h1>
-        <p>
-          Encontre hardware, descubra oportunidades e conte com assistência
-          técnica para deixar seu computador pronto para qualquer desafio.
-        </p>
-        <a href="#hardware" class="button">Explorar hardware</a>
-        <a href="#servicos" class="button button-outline">Conhecer serviços</a>
+    <section class="hero" id="inicio"><div class="container">
+      <span class="tag">Tecnologia • Hardware • Inovação</span>
+      <h1>Tecnologia certa.<br><span>Escolhas inteligentes.</span></h1>
+      <p>Encontre hardware, descubra oportunidades e conte com assistência técnica para deixar seu computador pronto para qualquer desafio.</p>
+      <a href="#hardware" class="button">Explorar hardware <svg class="icon button-icon"><use href="#i-arrow"/></svg></a>
+      <a href="#servicos" class="button button-outline">Conhecer serviços</a>
+    </div></section>
+    <section id="hardware"><div class="container">
+      <h2 class="section-title">Explore nosso universo tech</h2><p class="section-description">Hardware, componentes e oportunidades para montar ou melhorar seu PC.</p>
+      <div class="grid">
+        <article class="card"><svg class="icon card-icon"><use href="#i-cpu"/></svg><h3>Processadores</h3><p>Opções para trabalho, produtividade e jogos.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-gpu"/></svg><h3>Placas de vídeo</h3><p>GPUs para montar ou turbinar seu setup gamer.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-memory"/></svg><h3>Memória e SSD</h3><p>Mais velocidade e espaço para seu computador.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
       </div>
-    </section>
-
-    <section id="hardware">
-      <div class="container">
-        <h2 class="section-title">Explore nosso universo tech</h2>
-        <p class="section-description">
-          Hardware, componentes e oportunidades para montar ou melhorar seu PC.
-        </p>
-        <div class="grid">
-          <article class="card">
-            <div class="card-icon">🖥️</div>
-            <h3>Processadores</h3>
-            <p>Opções para trabalho, produtividade e jogos.</p>
-            <a href="#ofertas">Explorar produtos →</a>
-          </article>
-          <article class="card">
-            <div class="card-icon">🎮</div>
-            <h3>Placas de vídeo</h3>
-            <p>GPUs para montar ou turbinar seu setup gamer.</p>
-            <a href="#ofertas">Explorar produtos →</a>
-          </article>
-          <article class="card">
-            <div class="card-icon">⚡</div>
-            <h3>Memória e SSD</h3>
-            <p>Mais velocidade e espaço para seu computador.</p>
-            <a href="#ofertas">Explorar produtos →</a>
-          </article>
-        </div>
+    </div></section>
+    <section class="highlight" id="ofertas"><div class="container">
+      <h2 class="section-title">Vitrine Andre Correa Tech</h2><p class="section-description">Produtos e componentes que ajudam você a escolher seu próximo upgrade. Consulte disponibilidade e condições pelo WhatsApp.</p>
+      <div class="grid">
+        <article class="product-card"><div class="product-visual" aria-hidden="true"><svg class="icon product-icon"><use href="#i-drive"/></svg></div><div class="product-info"><span class="product-label">ARMAZENAMENTO</span><h3>SSD e NVMe</h3><p>Mais agilidade para iniciar o sistema, abrir programas e carregar jogos.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Tenho%20interesse%20em%20SSD%20ou%20NVMe." target="_blank" rel="noopener noreferrer">Consultar opções <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></div></article>
+        <article class="product-card"><div class="product-visual" aria-hidden="true"><svg class="icon product-icon"><use href="#i-memory"/></svg></div><div class="product-info"><span class="product-label">MEMÓRIA</span><h3>Memória RAM</h3><p>Encontre opções para ampliar a memória e melhorar a multitarefa.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20mem%C3%B3rias%20RAM." target="_blank" rel="noopener noreferrer">Consultar opções <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></div></article>
+        <article class="product-card"><div class="product-visual" aria-hidden="true"><svg class="icon product-icon"><use href="#i-gpu"/></svg></div><div class="product-info"><span class="product-label">DESEMPENHO</span><h3>Placas de vídeo</h3><p>Alternativas para jogos, criação de conteúdo e tarefas gráficas.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20placas%20de%20v%C3%ADdeo." target="_blank" rel="noopener noreferrer">Consultar opções <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></div></article>
       </div>
-    </section>
-
-    <section class="highlight" id="ofertas">
-      <div class="container">
-        <h2 class="section-title">Vitrine Andre Correa Tech</h2>
-        <p class="section-description">
-          Produtos e componentes que ajudam você a escolher seu próximo upgrade.
-          Consulte disponibilidade e condições pelo WhatsApp.
-        </p>
-
-        <div class="grid">
-          <article class="product-card">
-            <div class="product-visual" aria-hidden="true">💾</div>
-            <div class="product-info">
-              <span class="product-label">ARMAZENAMENTO</span>
-              <h3>SSD e NVMe</h3>
-              <p>Mais agilidade para iniciar o sistema, abrir programas e carregar jogos.</p>
-              <a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Tenho%20interesse%20em%20SSD%20ou%20NVMe." target="_blank" rel="noopener noreferrer">Consultar opções</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-visual" aria-hidden="true">🧠</div>
-            <div class="product-info">
-              <span class="product-label">MEMÓRIA</span>
-              <h3>Memória RAM</h3>
-              <p>Encontre opções para ampliar a memória e melhorar a multitarefa.</p>
-              <a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20mem%C3%B3rias%20RAM." target="_blank" rel="noopener noreferrer">Consultar opções</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <div class="product-visual" aria-hidden="true">🎮</div>
-            <div class="product-info">
-              <span class="product-label">DESEMPENHO</span>
-              <h3>Placas de vídeo</h3>
-              <p>Alternativas para jogos, criação de conteúdo e tarefas gráficas.</p>
-              <a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20placas%20de%20v%C3%ADdeo." target="_blank" rel="noopener noreferrer">Consultar opções</a>
-            </div>
-          </article>
-        </div>
-
-        <div class="notice">
-          <strong>Ofertas e links de parceiros em preparação.</strong>
-          <p>
-            Estamos organizando a seleção de produtos e lojas parceiras.
-            Os preços e links serão adicionados quando forem conferidos.
-          </p>
-        </div>
+      <div class="notice"><strong>Ofertas e links de parceiros em preparação.</strong><p>Estamos organizando a seleção de produtos e lojas parceiras. Os preços e links serão adicionados quando forem conferidos.</p></div>
+    </div></section>
+    <section id="servicos"><div class="container">
+      <h2 class="section-title">Assistência técnica</h2><p class="section-description">Cuidado, confiança e desempenho para seu computador.</p>
+      <div class="grid">
+        <article class="card"><svg class="icon card-icon"><use href="#i-wrench"/></svg><h3>Manutenção</h3><p>Diagnóstico, limpeza e manutenção de computadores.</p><a href="#contato">Consultar serviço <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-pc"/></svg><h3>Montagem de PCs</h3><p>Montagem e organização de computadores personalizados.</p><a href="#contato">Consultar serviço <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-rocket"/></svg><h3>Upgrade</h3><p>Melhorias para aumentar o desempenho do seu equipamento.</p><a href="#contato">Consultar serviço <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
       </div>
-    </section>
-
-    <section id="servicos">
-      <div class="container">
-        <h2 class="section-title">Assistência técnica</h2>
-        <p class="section-description">Cuidado, confiança e desempenho para seu computador.</p>
-        <div class="grid">
-          <article class="card">
-            <div class="card-icon">🔧</div>
-            <h3>Manutenção</h3>
-            <p>Diagnóstico, limpeza e manutenção de computadores.</p>
-            <a href="#contato">Consultar serviço →</a>
-          </article>
-          <article class="card">
-            <div class="card-icon">🛠️</div>
-            <h3>Montagem de PCs</h3>
-            <p>Montagem e organização de computadores personalizados.</p>
-            <a href="#contato">Consultar serviço →</a>
-          </article>
-          <article class="card">
-            <div class="card-icon">🚀</div>
-            <h3>Upgrade</h3>
-            <p>Melhorias para aumentar o desempenho do seu equipamento.</p>
-            <a href="#contato">Consultar serviço →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contato">
-      <div class="container">
-        <span class="tag">Andre Correa Tech</span>
-        <h2 class="section-title">Seu mundo tech em boas mãos!</h2>
-        <p>
-          Tecnologia, informação e assistência técnica em um só lugar.
-          Entre em contato para consultar nossos serviços e produtos.
-        </p>
-        <a href="https://wa.me/5521992833089?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Andre%20Correa%20Tech."
-           target="_blank" rel="noopener noreferrer" class="button">Falar pelo WhatsApp</a>
-      </div>
-    </section>
+    </div></section>
+    <section class="contact" id="contato"><div class="container">
+      <span class="tag">Andre Correa Tech</span><h2 class="section-title">Seu mundo tech em boas mãos!</h2>
+      <p>Tecnologia, informação e assistência técnica em um só lugar. Entre em contato para consultar nossos serviços e produtos.</p>
+      <a href="https://wa.me/5521992833089?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Andre%20Correa%20Tech." target="_blank" rel="noopener noreferrer" class="button"><svg class="icon button-icon"><use href="#i-message"/></svg>Falar pelo WhatsApp</a>
+    </div></section>
   </main>
-
-  <footer>
-    <div class="container">
-      © 2026 Andre Correa Tech. Todos os direitos reservados.
-      <br>Seu mundo tech em boas mãos!
-    </div>
-  </footer>
+  <footer><div class="container">© 2026 Andre Correa Tech. Todos os direitos reservados.<br>Seu mundo tech em boas mãos!</div></footer>
 </body>
 </html>
