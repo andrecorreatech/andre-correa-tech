@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Monte seu PC com orientação de compatibilidade e custo-benefício na Andre Correa Tech.">
+<meta name="theme-color" content="#080b12"><title>Monte seu PC | Andre Correa Tech</title>
+<style>
+:root{--bg:#080b12;--surface:#101725;--surface2:#0d1421;--blue:#168cff;--light:#50b4ff;--white:#f4f7fc;--muted:#9ba9bd;--border:#202d40}
+*{box-sizing:border-box;margin:0;padding:0}body{background:var(--bg);color:var(--white);font:16px/1.6 Arial,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}header{background:#0b101bf5;border-bottom:1px solid var(--border);padding:18px 0}.nav{display:flex;justify-content:space-between;gap:15px;align-items:center}.logo{font-weight:800;font-size:20px}.logo span{color:var(--light)}.back{color:var(--light);font-size:14px}.hero{padding:58px 0 35px}.tag{color:var(--light);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,52px);line-height:1.12;margin:12px 0}.hero p,.muted{color:var(--muted);max-width:720px}.layout{display:grid;grid-template-columns:1.5fr .8fr;gap:22px;align-items:start;padding-bottom:65px}.panel{background:var(--surface);border:1px solid var(--border);border-radius:13px;padding:24px}.panel h2{font-size:22px;margin-bottom:6px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:22px}.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:7px}.field select{width:100%;background:#0b1422;color:var(--white);border:1px solid #2a405c;border-radius:8px;padding:13px;font-size:14px}.field select:focus{outline:1px solid var(--blue);border-color:var(--blue)}.result{position:sticky;top:20px}.total{font-size:14px;color:var(--muted);margin:20px 0 4px}.status{padding:14px;border-radius:9px;margin-top:14px;font-size:14px;background:#10243a;border:1px solid #1e5686}.status.ok{background:#102a24;border-color:#236b50}.status.warn{background:#302416;border-color:#8b5b1e}.status.error{background:#321b22;border-color:#873447}.parts{list-style:none;margin-top:15px}.parts li{padding:9px 0;border-bottom:1px solid var(--border);font-size:13px;color:var(--muted)}.parts strong{color:var(--white);display:block}.btn{display:inline-block;border:0;border-radius:8px;background:var(--blue);color:white;font-weight:bold;padding:12px 17px;cursor:pointer;margin-top:17px}.btn:hover{background:var(--light)}.note{font-size:12px;color:var(--muted);margin-top:18px}.checks{margin-top:18px}.checks p{font-size:13px;padding:7px 0;border-bottom:1px solid var(--border)}footer{border-top:1px solid var(--border);padding:22px 0;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.result{position:static}.fields{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="index.html">ANDRE CORREA <span>TECH.</span></a><a class="back" href="index.html">← Voltar ao início</a></div></header>
+<main class="wrap">
+<section class="hero"><span class="tag">Monte com inteligência</span><h1>Seu PC, do seu jeito.<br><span style="color:var(--light)">Sem comprar peça errada.</span></h1><p>Escolha os componentes e confira alertas básicos de compatibilidade. A proposta é encontrar o melhor equilíbrio entre preço, desempenho e possibilidade de upgrade — para jogos, trabalho, estudos ou uso doméstico.</p></section>
+<div class="layout">
+<section class="panel"><h2>Monte sua configuração</h2><p class="muted">Selecione as peças. Você pode deixar campos em branco e montar aos poucos.</p>
+<div class="fields">
+<div class="field"><label for="cpu">Processador</label><select id="cpu"><option value="">Escolha o processador</option><option value="r5-5600">AMD Ryzen 5 5600 — AM4</option><option value="r7-5700x">AMD Ryzen 7 5700X — AM4</option><option value="r5-7600">AMD Ryzen 5 7600 — AM5</option><option value="r7-7700">AMD Ryzen 7 7700 — AM5</option><option value="i5-12400">Intel Core i5-12400 — LGA1700</option><option value="i5-13400">Intel Core i5-13400 — LGA1700</option></select></div>
+<div class="field"><label for="board">Placa-mãe</label><select id="board"><option value="">Escolha a placa-mãe</option><option value="b450">B450 — AM4 / DDR4</option><option value="b550">B550 — AM4 / DDR4</option><option value="a520">A520 — AM4 / DDR4</option><option value="a620">A620 — AM5 / DDR5</option><option value="b650">B650 — AM5 / DDR5</option><option value="h610">H610 — LGA1700 / DDR4</option><option value="b760d4">B760 — LGA1700 / DDR4</option><option value="b760d5">B760 — LGA1700 / DDR5</option></select></div>
+<div class="field"><label for="ram">Memória</label><select id="ram"><option value="">Escolha a memória</option><option value="d4-16">16 GB DDR4</option><option value="d4-32">32 GB DDR4</option><option value="d5-16">16 GB DDR5</option><option value="d5-32">32 GB DDR5</option></select></div>
+<div class="field"><label for="gpu">Placa de vídeo</label><select id="gpu"><option value="">Escolha a placa de vídeo</option><option value="none">Sem placa dedicada / vídeo integrado</option><option value="rx6600">Radeon RX 6600 — estimativa 132 W</option><option value="rtx4060">GeForce RTX 4060 — estimativa 115 W</option><option value="rx7600">Radeon RX 7600 — estimativa 165 W</option><option value="rtx4070">GeForce RTX 4070 — estimativa 200 W</option></select></div>
+<div class="field"><label for="storage">Armazenamento</label><select id="storage"><option value="">Escolha o armazenamento</option><option>SSD SATA 480/500 GB</option><option>SSD NVMe 1 TB</option><option>SSD NVMe 2 TB</option><option>SSD SATA 1 TB</option></select></div>
+<div class="field"><label for="psu">Fonte</label><select id="psu"><option value="">Escolha a fonte</option><option value="450">450 W</option><option value="550">550 W</option><option value="650">650 W</option><option value="750">750 W</option><option value="850">850 W</option></select></div>
+<div class="field"><label for="case">Gabinete</label><select id="case"><option value="">Escolha o gabinete</option><option value="mATX">Gabinete compacto / mATX</option><option value="mid">Gabinete mid-tower</option><option value="full">Gabinete full-tower</option></select></div>
+<div class="field"><label for="use">Uso principal</label><select id="use"><option>Uso doméstico e estudos</option><option>Trabalho e produtividade</option><option>Jogos em Full HD</option><option>Jogos em alta resolução</option><option>Criação de conteúdo</option></select></div>
+</div>
+<p class="note">A lista é uma primeira base demonstrativa de componentes, não um catálogo completo nem uma cotação atual. A compatibilidade será ampliada conforme adicionarmos modelos e especificações verificadas.</p>
+</section>
+<aside class="panel result"><h2>Resumo da montagem</h2><p class="muted">Alertas atualizados enquanto você escolhe.</p><div id="status" class="status">Escolha os componentes para iniciar a análise.</div><div class="checks" id="checks"></div><ul class="parts" id="parts"></ul><a id="whatsapp" class="btn" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20ajuda%20para%20avaliar%20uma%20montagem%20de%20PC." target="_blank" rel="noopener">Pedir avaliação pelo WhatsApp</a><p class="note">Ainda não exibimos preços para não inventar valores. A etapa seguinte será integrar fontes autorizadas e comparar preço, frete e condições.</p></aside>
+</div>
+</main>
+<footer><div class="wrap">© 2026 Andre Correa Tech • Seu mundo tech em boas mãos!</div></footer>
+<script>
+const $=id=>document.getElementById(id);
+const data={
+cpu:{"r5-5600":["Ryzen 5 5600","AM4"],"r7-5700x":["Ryzen 7 5700X","AM4"],"r5-7600":["Ryzen 5 7600","AM5"],"r7-7700":["Ryzen 7 7700","AM5"],"i5-12400":["Core i5-12400","LGA1700"],"i5-13400":["Core i5-13400","LGA1700"]},
+board:{"b450":["B450","AM4","DDR4"],"b550":["B550","AM4","DDR4"],"a520":["A520","AM4","DDR4"],"a620":["A620","AM5","DDR5"],"b650":["B650","AM5","DDR5"],"h610":["H610","LGA1700","DDR4"],"b760d4":["B760 DDR4","LGA1700","DDR4"],"b760d5":["B760 DDR5","LGA1700","DDR5"]},
+gpu:{"none":["Sem placa dedicada",0],"rx6600":["Radeon RX 6600",132],"rtx4060":["GeForce RTX 4060",115],"rx7600":["Radeon RX 7600",165],"rtx4070":["GeForce RTX 4070",200]}
+};
+function analyze(){
+ const cpu=$('cpu').value,board=$('board').value,ram=$('ram').value,gpu=$('gpu').value,psu=Number($('psu').value||0);
+ const warnings=[],good=[],selected=[];
+ if(cpu){selected.push(['Processador',data.cpu[cpu][0]);}
+ if(board)selected.push(['Placa-mãe',data.board[board][0]]);
+ if(ram)selected.push(['Memória', $('ram').selectedOptions[0].text]);
+ if(gpu)selected.push(['Placa de vídeo',data.gpu[gpu][0]]);
+ if($('storage').value)selected.push(['Armazenamento',$('storage').value]);
+ if(psu)selected.push(['Fonte',psu+' W']);
+ if($('case').value)selected.push(['Gabinete',$('case').selectedOptions[0].text]);
+ if(cpu&&board){if(data.cpu[cpu][1]!==data.board[board][1])warnings.push('Processador e placa-mãe usam plataformas diferentes ('+data.cpu[cpu][1]+' e '+data.board[board][1]+').');else good.push('Soquete/plataforma do processador e placa-mãe conferem.');}
+ if(board&&ram){const type=ram.startsWith('d4')?'DDR4':'DDR5';if(data.board[board][2]!==type)warnings.push('A placa-mãe selecionada é '+data.board[board][2]+', mas a memória escolhida é '+type+'.');else good.push('Geração da memória compatível com a placa-mãe.');}
+ if(gpu&&gpu!=='none'&&psu){const need=Math.ceil((data.gpu[gpu][1]+180)*1.25/50)*50;if(psu<need)warnings.push('Fonte de '+psu+' W pode ficar abaixo da margem estimada para essa configuração (referência inicial: '+need+' W). Verifique recomendação do fabricante e qualidade da fonte.');else good.push('Potência nominal da fonte parece ter margem inicial para a GPU selecionada; confirme conectores e qualidade.');}
+ if(gpu==='none')good.push('Sem placa dedicada selecionada: confirme se o processador escolhido possui vídeo integrado.');
+ $('status').className='status '+(warnings.length?'warn':(good.length?'ok':''));
+ $('status').textContent=warnings.length?'Encontramos pontos para conferir.':(good.length?'Nenhum conflito básico identificado nas escolhas preenchidas.':'Escolha os componentes para iniciar a análise.');
+ $('checks').innerHTML=[...warnings.map(x=>'<p>⚠ '+x+'</p>'),...good.map(x=>'<p>✓ '+x+'</p>')].join('');
+ $('parts').innerHTML=selected.map(x=>'<li><strong>'+x[0]+'</strong>'+x[1]+'</li>').join('');
+ const message='Olá! Quero avaliar esta montagem na Andre Correa Tech:%0A'+selected.map(x=>encodeURIComponent(x[0]+': '+x[1])).join('%0A')+'%0AUso: '+encodeURIComponent($('use').value);
+ $('whatsapp').href='https://wa.me/5521992833089?text='+message;
+}
+document.querySelectorAll('select').forEach(el=>el.addEventListener('change',analyze));analyze();
+</script>
+</body></html>
