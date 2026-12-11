@@ -18,13 +18,13 @@
 <section class="panel"><h2>Monte sua configuração</h2><p class="muted">Selecione as peças. Você pode deixar campos em branco e montar aos poucos.</p>
 <div class="fields">
 <div class="field"><label for="cpu">Processador</label><input id="cpu" list="cpuOptions" placeholder="Digite: Ryzen 5 5600, i5-12400..."><datalist id="cpuOptions"><option value="AMD Ryzen 5 5600"><option value="AMD Ryzen 7 5700X"><option value="AMD Ryzen 5 7600"><option value="AMD Ryzen 7 7700"><option value="Intel Core i5-12400"><option value="Intel Core i5-13400"></datalist></div>
-<div class="field"><label for="board">Placa-mãe</label><select id="board"><option value="">Escolha a placa-mãe</option><option value="b450">B450 — AM4 / DDR4</option><option value="b550">B550 — AM4 / DDR4</option><option value="a520">A520 — AM4 / DDR4</option><option value="a620">A620 — AM5 / DDR5</option><option value="b650">B650 — AM5 / DDR5</option><option value="h610">H610 — LGA1700 / DDR4</option><option value="b760d4">B760 — LGA1700 / DDR4</option><option value="b760d5">B760 — LGA1700 / DDR5</option></select></div>
-<div class="field"><label for="ram">Memória</label><select id="ram"><option value="">Escolha a memória</option><option value="d4-16">16 GB DDR4</option><option value="d4-32">32 GB DDR4</option><option value="d5-16">16 GB DDR5</option><option value="d5-32">32 GB DDR5</option></select></div>
+<div class="field"><label for="board">Placa-mãe</label><input id="board" list="boardOptions" placeholder="Digite: B550, B650, H610..."><datalist id="boardOptions"><option value="B450"><option value="B550"><option value="A520"><option value="A620"><option value="B650"><option value="H610"><option value="B760 DDR4"><option value="B760 DDR5"></datalist></div>
+<div class="field"><label for="ram">Memória RAM</label><input id="ram" list="ramOptions" placeholder="Digite: 16 GB DDR4, 32 GB DDR5..."><datalist id="ramOptions"><option value="16 GB DDR4"><option value="32 GB DDR4"><option value="16 GB DDR5"><option value="32 GB DDR5"></datalist></div>
 <div class="field"><label for="gpu">Placa de vídeo</label><input id="gpu" list="gpuOptions" placeholder="Digite: RTX 4060, RX 6600..."><datalist id="gpuOptions"><option value="NVIDIA GeForce RTX 4060"><option value="AMD Radeon RX 6600"><option value="AMD Radeon RX 7600"><option value="NVIDIA GeForce RTX 4070"><option value="Sem placa dedicada"></datalist></div>
-<div class="field"><label for="storage">Armazenamento</label><select id="storage"><option value="">Escolha o armazenamento</option><option>SSD SATA 480/500 GB</option><option>SSD NVMe 1 TB</option><option>SSD NVMe 2 TB</option><option>SSD SATA 1 TB</option></select></div>
-<div class="field"><label for="psu">Fonte</label><select id="psu"><option value="">Escolha a fonte</option><option value="450">450 W</option><option value="550">550 W</option><option value="650">650 W</option><option value="750">750 W</option><option value="850">850 W</option></select></div>
-<div class="field"><label for="case">Gabinete</label><select id="case"><option value="">Escolha o gabinete</option><option value="mATX">Gabinete compacto / mATX</option><option value="mid">Gabinete mid-tower</option><option value="full">Gabinete full-tower</option></select></div>
-<div class="field"><label for="use">Uso principal</label><select id="use"><option>Uso doméstico e estudos</option><option>Trabalho e produtividade</option><option>Jogos em Full HD</option><option>Jogos em alta resolução</option><option>Criação de conteúdo</option></select></div>
+<div class="field"><label for="storage">Armazenamento</label><input id="storage" list="storageOptions" placeholder="Digite: SSD NVMe 1 TB..."><datalist id="storageOptions"><option value="SSD SATA 480/500 GB"><option value="SSD NVMe 1 TB"><option value="SSD NVMe 2 TB"><option value="SSD SATA 1 TB"></datalist></div>
+<div class="field"><label for="psu">Fonte</label><input id="psu" list="psuOptions" inputmode="numeric" placeholder="Digite: 650 W, Corsair 750W..."><datalist id="psuOptions"><option value="450 W"><option value="550 W"><option value="650 W"><option value="750 W"><option value="850 W"></datalist></div>
+<div class="field"><label for="case">Gabinete</label><input id="case" list="caseOptions" placeholder="Digite modelo ou tamanho..."><datalist id="caseOptions"><option value="Gabinete compacto mATX"><option value="Gabinete mid-tower"><option value="Gabinete full-tower"></datalist></div>
+<div class="field"><label for="use">Uso principal</label><input id="use" list="useOptions" placeholder="Digite o uso principal..."><datalist id="useOptions"><option value="Uso doméstico e estudos"><option value="Trabalho e produtividade"><option value="Jogos em Full HD"><option value="Jogos em alta resolução"><option value="Criação de conteúdo"></datalist></div>
 </div>
 <p class="note">A lista é uma primeira base demonstrativa de componentes, não um catálogo completo nem uma cotação atual. A compatibilidade será ampliada conforme adicionarmos modelos e especificações verificadas.</p>
 </section>
@@ -44,6 +44,8 @@ function resolveCpu(value){
  const aliases={'r5-5600':'r5-5600','ryzen55600':'r5-5600','r7-5700x':'r7-5700x','ryzen75700x':'r7-5700x','r5-7600':'r5-7600','ryzen57600':'r5-7600','r7-7700':'r7-7700','ryzen77700':'r7-7700','i5-12400':'i5-12400','corei5-12400':'i5-12400','i5-13400':'i5-13400','corei5-13400':'i5-13400'};
  return aliases[v]||'';
 }
+function resolveBoard(value){const v=value.toLowerCase().replace(/\s+/g,'');return ({b450:'b450',b550:'b550',a520:'a520',a620:'a620',b650:'b650',h610:'h610',b760ddr4:'b760d4',b760d4:'b760d4',b760ddr5:'b760d5',b760d5:'b760d5'})[v]||'';}
+function resolveRam(value){const v=value.toLowerCase().replace(/\s+/g,'');const d=v.includes('ddr4')?'d4':v.includes('ddr5')?'d5':'';const cap=v.match(/16|32/);return d&&cap?d+'-'+cap[0]:'';}
 function resolveGpu(value){
  const v=value.toLocaleLowerCase('pt-BR').replace(/\\s+/g,'');
  if(!v)return '';
@@ -55,15 +57,15 @@ function resolveGpu(value){
  return '';
 }
 function analyze(){
- const cpu=resolveCpu($('cpu').value),board=$('board').value,ram=$('ram').value,gpu=resolveGpu($('gpu').value),psu=Number($('psu').value||0);
+ const cpu=resolveCpu($('cpu').value),board=resolveBoard($('board').value),ram=resolveRam($('ram').value),gpu=resolveGpu($('gpu').value),psu=parseInt(($('psu').value.match(/\d+/)||['0'])[0],10);
  const warnings=[],good=[],selected=[];
  if($('cpu').value.trim()){selected.push(['Processador',data.cpu[cpu]?.[0]||$('cpu').value.trim()]);if(!cpu)warnings.push('Ainda não temos dados de compatibilidade cadastrados para esse processador. Vamos precisar conferir o modelo antes de validar a montagem.');}
- if(board)selected.push(['Placa-mãe',data.board[board][0]]);
- if(ram)selected.push(['Memória', $('ram').selectedOptions[0].text]);
+ if($('board').value.trim())selected.push(['Placa-mãe',data.board[board]?.[0]||$('board').value.trim()]);if($('board').value.trim()&&!board)warnings.push('Modelo de placa-mãe ainda sem dados técnicos cadastrados; confira plataforma e memória.');
+ if($('ram').value.trim())selected.push(['Memória RAM',$('ram').value.trim()]);if($('ram').value.trim()&&!ram)warnings.push('Informe se a memória é DDR4 ou DDR5 para validar a compatibilidade.');
  if($('gpu').value.trim()){selected.push(['Placa de vídeo',data.gpu[gpu]?.[0]||$('gpu').value.trim()]);if(!gpu)warnings.push('Ainda não temos dados técnicos cadastrados para essa placa de vídeo. Vamos precisar conferir o modelo antes de validar a fonte e a montagem.');}
- if($('storage').value)selected.push(['Armazenamento',$('storage').value]);
- if(psu)selected.push(['Fonte',psu+' W']);
- if($('case').value)selected.push(['Gabinete',$('case').selectedOptions[0].text]);
+ if($('storage').value.trim())selected.push(['Armazenamento',$('storage').value.trim()]);
+ if($('psu').value.trim())selected.push(['Fonte',$('psu').value.trim()]);
+ if($('case').value.trim())selected.push(['Gabinete',$('case').value.trim()]);
  if(cpu&&board){if(data.cpu[cpu][1]!==data.board[board][1])warnings.push('Processador e placa-mãe usam plataformas diferentes ('+data.cpu[cpu][1]+' e '+data.board[board][1]+').');else good.push('Soquete/plataforma do processador e placa-mãe conferem.');}
  if(board&&ram){const type=ram.startsWith('d4')?'DDR4':'DDR5';if(data.board[board][2]!==type)warnings.push('A placa-mãe selecionada é '+data.board[board][2]+', mas a memória escolhida é '+type+'.');else good.push('Geração da memória compatível com a placa-mãe.');}
  if(gpu&&gpu!=='none'&&psu){const need=Math.ceil((data.gpu[gpu][1]+180)*1.25/50)*50;if(psu<need)warnings.push('Fonte de '+psu+' W pode ficar abaixo da margem estimada para essa configuração (referência inicial: '+need+' W). Verifique recomendação do fabricante e qualidade da fonte.');else good.push('Potência nominal da fonte parece ter margem inicial para a GPU selecionada; confirme conectores e qualidade.');}
@@ -75,6 +77,6 @@ function analyze(){
  const message='Olá! Quero avaliar esta montagem na Andre Correa Tech:%0A'+selected.map(x=>encodeURIComponent(x[0]+': '+x[1])).join('%0A')+'%0AUso: '+encodeURIComponent($('use').value);
  $('whatsapp').href='https://wa.me/5521992833089?text='+message;
 }
-document.querySelectorAll('select,input').forEach(el=>el.addEventListener('input',analyze));document.querySelectorAll('select').forEach(el=>el.addEventListener('change',analyze));analyze();
+document.querySelectorAll('select,input').forEach(el=>el.addEventListener('input',analyze));document.querySelectorAll('select,input').forEach(el=>el.addEventListener('input',analyze));document.querySelectorAll('select').forEach(el=>el.addEventListener('change',analyze));analyze();
 </script>
 </body></html>
