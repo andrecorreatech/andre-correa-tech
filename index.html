@@ -75,25 +75,33 @@
         <article class="card"><svg class="icon card-icon"><use href="#i-cpu"/></svg><h3>Processadores</h3><p>Opções para trabalho, produtividade e jogos.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
         <article class="card"><svg class="icon card-icon"><use href="#i-gpu"/></svg><h3>Placas de vídeo</h3><p>GPUs para montar ou turbinar seu setup gamer.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
         <article class="card"><svg class="icon card-icon"><use href="#i-memory"/></svg><h3>Memória e SSD</h3><p>Mais velocidade e espaço para seu computador.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><svg class="icon card-icon"><use href="#i-monitor"/></svg><h3>Periféricos e acessórios</h3><p>Complete seu setup com os acessórios certos.</p><a href="#ofertas">Explorar produtos <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
       </div>
     </div></section>
     <section class="highlight" id="ofertas"><div class="container">
-      <h2 class="section-title">Vitrine Andre Correa Tech</h2><p class="section-description">Produtos e componentes que ajudam você a escolher seu próximo upgrade. Consulte disponibilidade e condições pelo WhatsApp.</p>
-      <div class="grid">
-        <article class="product-card"><div class="product-visual" aria-hidden="true"><svg class="icon product-icon"><use href="#i-drive"/></svg></div><div class="product-info"><span class="product-label">ARMAZENAMENTO</span><h3>SSD e NVMe</h3><p>Mais agilidade para iniciar o sistema, abrir programas e carregar jogos.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Tenho%20interesse%20em%20SSD%20ou%20NVMe." target="_blank" rel="noopener noreferrer">Consultar opções <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></div></article>
-        <article class="product-card"><div class="product-visual" aria-hidden="true"><svg class="icon product-icon"><use href="#i-memory"/></svg></div><div class="product-info"><span class="product-label">MEMÓRIA</span><h3>Memória RAM</h3><p>Encontre opções para ampliar a memória e melhorar a multitarefa.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20mem%C3%B3rias%20RAM." target="_blank" rel="noopener noreferrer">Consultar opções <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></div></article>
-        <article class="product-card"><div class="product-visual" aria-hidden="true"><svg class="icon product-icon"><use href="#i-gpu"/></svg></div><div class="product-info"><span class="product-label">DESEMPENHO</span><h3>Placas de vídeo</h3><p>Alternativas para jogos, criação de conteúdo e tarefas gráficas.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20placas%20de%20v%C3%ADdeo." target="_blank" rel="noopener noreferrer">Consultar opções <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></div></article>
+      <h2 class="section-title">Vitrine Andre Correa Tech</h2><p class="section-description">Produtos e componentes para montar, melhorar ou completar seu setup. Consulte preço, compatibilidade e disponibilidade pelo WhatsApp.</p>
+      <div class="toolbar"><input class="search" id="search" type="search" placeholder="Buscar produto ou categoria..." aria-label="Buscar produtos"><div class="filters"><button class="filter active" data-filter="todos">Tudo</button><button class="filter" data-filter="processadores">Processadores</button><button class="filter" data-filter="placas">Placas de vídeo</button><button class="filter" data-filter="memoria">Memória</button><button class="filter" data-filter="armazenamento">SSD</button></div></div>
+      <div class="grid" id="productGrid">
+        <article class="product-card" data-category="processadores"><div class="product-visual"><svg class="icon product-icon"><use href="#i-cpu"/></svg></div><div class="product-info"><span class="product-label">PROCESSAMENTO</span><h3>Processadores</h3><p>Encontre opções Intel e AMD para seu orçamento e sua placa-mãe.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20um%20processador." target="_blank" rel="noopener noreferrer">Consultar opções</a></div></article>
+        <article class="product-card" data-category="placas"><div class="product-visual"><svg class="icon product-icon"><use href="#i-gpu"/></svg></div><div class="product-info"><span class="product-label">GRÁFICOS</span><h3>Placas de vídeo</h3><p>GPUs para jogos, criação de conteúdo e evolução do setup.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20placas%20de%20v%C3%ADdeo." target="_blank" rel="noopener noreferrer">Consultar opções</a></div></article>
+        <article class="product-card" data-category="memoria"><div class="product-visual"><svg class="icon product-icon"><use href="#i-memory"/></svg></div><div class="product-info"><span class="product-label">MEMÓRIA</span><h3>Memória RAM</h3><p>DDR4 ou DDR5: encontre a memória certa para sua máquina.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20mem%C3%B3ria%20RAM." target="_blank" rel="noopener noreferrer">Consultar opções</a></div></article>
+        <article class="product-card" data-category="armazenamento"><div class="product-visual"><svg class="icon product-icon"><use href="#i-drive"/></svg></div><div class="product-info"><span class="product-label">ARMAZENAMENTO</span><h3>SSD e NVMe</h3><p>Mais velocidade para iniciar o sistema e abrir seus programas.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20SSD%20ou%20NVMe." target="_blank" rel="noopener noreferrer">Consultar opções</a></div></article>
+        <article class="product-card" data-category="perifericos"><div class="product-visual"><svg class="icon product-icon"><use href="#i-monitor"/></svg></div><div class="product-info"><span class="product-label">SETUP GAMER</span><h3>Periféricos</h3><p>Teclados, mouses, headsets e acessórios para completar seu espaço.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20consultar%20perif%C3%A9ricos%20para%20PC." target="_blank" rel="noopener noreferrer">Consultar opções</a></div></article>
+        <article class="product-card" data-category="fontes"><div class="product-visual"><svg class="icon product-icon"><use href="#i-pc"/></svg></div><div class="product-info"><span class="product-label">UPGRADE</span><h3>Fontes e gabinetes</h3><p>Uma base confiável para montar ou renovar seu computador.</p><a class="button" href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20ajuda%20com%20fonte%20ou%20gabinete." target="_blank" rel="noopener noreferrer">Consultar opções</a></div></article>
       </div>
-      <div class="notice"><strong>Ofertas e links de parceiros em preparação.</strong><p>Estamos organizando a seleção de produtos e lojas parceiras. Os preços e links serão adicionados quando forem conferidos.</p></div>
+      <div class="empty" id="empty">Não encontramos itens com esse termo. Tente outra busca.</div>
+      <div class="notice"><strong>Ofertas e links de parceiros em preparação.</strong><p>Estamos organizando a seleção de produtos e lojas parceiras. Preços, estoque e links serão publicados depois de conferidos.</p></div>
     </div></section>
     <section id="servicos"><div class="container">
-      <h2 class="section-title">Assistência técnica</h2><p class="section-description">Cuidado, confiança e desempenho para seu computador.</p>
+      <h2 class="section-title">Assistência técnica</h2><p class="section-description">Atendimento com diagnóstico, organização e transparência. Peças e licenças, quando necessárias, são cobradas à parte.</p>
       <div class="grid">
-        <article class="card"><svg class="icon card-icon"><use href="#i-wrench"/></svg><h3>Manutenção</h3><p>Diagnóstico, limpeza e manutenção de computadores.</p><a href="#contato">Consultar serviço <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><svg class="icon card-icon"><use href="#i-pc"/></svg><h3>Montagem de PCs</h3><p>Montagem e organização de computadores personalizados.</p><a href="#contato">Consultar serviço <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
-        <article class="card"><svg class="icon card-icon"><use href="#i-rocket"/></svg><h3>Upgrade</h3><p>Melhorias para aumentar o desempenho do seu equipamento.</p><a href="#contato">Consultar serviço <svg class="icon button-icon"><use href="#i-arrow"/></svg></a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-wrench"/></svg><h3>Diagnóstico desktop</h3><div class="service-price">R$ 50 <small>/ serviço</small></div><p>Análise inicial para identificar possíveis falhas e orientar a solução.</p><a href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20agendar%20um%20diagn%C3%B3stico%20de%20desktop." target="_blank" rel="noopener noreferrer">Solicitar atendimento</a></article>
+        <article class="card service-featured"><svg class="icon card-icon"><use href="#i-tools"/></svg><h3>PC em Dia</h3><div class="service-price">R$ 170 <small>/ mão de obra</small></div><p>Pacote de cuidados para deixar o computador organizado e em ordem.</p><a href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Tenho%20interesse%20no%20pacote%20PC%20em%20Dia." target="_blank" rel="noopener noreferrer">Quero esse pacote</a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-monitor"/></svg><h3>PC Renovado</h3><div class="service-price">R$ 190 <small>/ mão de obra</small></div><p>Pacote de manutenção e renovação para recuperar o fôlego da máquina.</p><a href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Tenho%20interesse%20no%20pacote%20PC%20Renovado." target="_blank" rel="noopener noreferrer">Quero esse pacote</a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-wrench"/></svg><h3>Limpeza desktop</h3><div class="service-price">R$ 120 <small>/ mão de obra</small></div><p>Limpeza física do gabinete e componentes, conforme avaliação.</p><a href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20agendar%20uma%20limpeza%20de%20desktop." target="_blank" rel="noopener noreferrer">Solicitar atendimento</a></article>
+        <article class="card service-featured"><svg class="icon card-icon"><use href="#i-pc"/></svg><h3>PC Gamer</h3><div class="service-price">R$ 250 <small>/ mão de obra</small></div><p>Montagem e preparação de setup gamer conforme os componentes escolhidos.</p><a href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Tenho%20interesse%20no%20servi%C3%A7o%20PC%20Gamer." target="_blank" rel="noopener noreferrer">Montar meu PC</a></article>
+        <article class="card"><svg class="icon card-icon"><use href="#i-rocket"/></svg><h3>Upgrade personalizado</h3><div class="service-price">Sob consulta</div><p>Orientação para escolher peças compatíveis e evoluir seu computador.</p><a href="https://wa.me/5521992833089?text=Ol%C3%A1!%20Quero%20planejar%20um%20upgrade%20no%20meu%20PC." target="_blank" rel="noopener noreferrer">Planejar upgrade</a></article>
       </div>
+      <p class="fineprint">Valores de mão de obra. Peças, licenças e serviços adicionais são orçados separadamente. Diagnóstico e escopo confirmados antes da execução.</p>
     </div></section>
     <section class="contact" id="contato"><div class="container">
       <span class="tag">Andre Correa Tech</span><h2 class="section-title">Seu mundo tech em boas mãos!</h2>
@@ -102,7 +110,6 @@
     </div></section>
   </main>
   <footer><div class="container">© 2026 Andre Correa Tech. Todos os direitos reservados.<br>Seu mundo tech em boas mãos!</div></footer>
-
 <script>
 const searchInput=document.getElementById('search');
 const productCards=[...document.querySelectorAll('#productGrid [data-category]')];
@@ -126,11 +133,6 @@ filterButtons.forEach(button=>button.addEventListener('click',()=>{
   applyCatalogFilters();
 }));
 searchInput.addEventListener('input',applyCatalogFilters);
-document.querySelectorAll('[data-jump]').forEach(link=>link.addEventListener('click',()=>{
-  activeFilter=link.dataset.jump;
-  filterButtons.forEach(item=>item.classList.toggle('active',item.dataset.filter===activeFilter));
-  applyCatalogFilters();
-}));
 </script>
 </body>
 </html>
