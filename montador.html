@@ -42,7 +42,7 @@ gpu:{"none":["Sem placa dedicada",0],"rx6600":["Radeon RX 6600",132],"rtx4060":[
 function analyze(){
  const cpu=$('cpu').value,board=$('board').value,ram=$('ram').value,gpu=$('gpu').value,psu=Number($('psu').value||0);
  const warnings=[],good=[],selected=[];
- if(cpu){selected.push(['Processador',data.cpu[cpu][0]);}
+ if(cpu){selected.push(['Processador',data.cpu[cpu][0]]);}
  if(board)selected.push(['Placa-mãe',data.board[board][0]]);
  if(ram)selected.push(['Memória', $('ram').selectedOptions[0].text]);
  if(gpu)selected.push(['Placa de vídeo',data.gpu[gpu][0]]);
