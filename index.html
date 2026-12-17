@@ -18,6 +18,7 @@
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:8px;background:var(--blue);border:1px solid var(--blue);color:white;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px);background:#0877db}.btn.secondary{background:transparent;border-color:#47749e;margin-left:10px}.btn.whatsapp{background:var(--green);border-color:var(--green);color:#062c17}.btn.whatsapp:hover{background:#45e17f}
     section{padding:76px 0;scroll-margin-top:80px}.sectionhead{max-width:720px;margin-bottom:32px}.sectionhead h2{font-size:clamp(27px,4vw,36px);line-height:1.2;margin:8px 0 12px}.sectionhead p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:25px;transition:.2s}.card:hover{border-color:#287fc1;transform:translateY(-3px)}.symbol{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#12385d,#0c2038);border:1px solid #24527b;color:var(--ice);margin-bottom:17px;box-shadow:inset 0 0 18px rgba(22,140,255,.08)}.symbol svg{width:27px;height:27px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card h3{font-size:18px;margin-bottom:8px}.card p{color:var(--muted);font-size:14px}.price{font-size:27px;font-weight:900;margin:12px 0 6px}.price small{font-size:12px;color:var(--muted);font-weight:500}.card .textlink{display:inline-block;margin-top:16px;color:var(--ice);font-weight:800;font-size:14px}
     .builder{background:linear-gradient(145deg,#0e1a2b,#0b111c);border:1px solid #24527b;border-radius:16px;padding:26px}.builder-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.builder .field{margin:0}.builder .field label{color:var(--white)}.builder .hint{color:var(--muted);font-size:12px;margin-top:5px}.builder-summary{margin-top:22px;padding:20px;background:#080f1a;border:1px solid var(--line);border-radius:12px}.builder-summary h3{font-size:18px;margin-bottom:8px}.builder-summary p{color:var(--muted);font-size:14px}.builder-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.builder .btn{cursor:pointer}.builder-warning{margin-top:14px;color:#b9c8da;font-size:12px}.builder .field select,.builder .field input{width:100%;background:#0a111d;border:1px solid #2a3a50;border-radius:8px;padding:12px;color:white;font:inherit;outline:none}.builder .field select:focus,.builder .field input:focus{border-color:var(--blue)}@media(max-width:760px){.builder-grid{grid-template-columns:1fr}.builder{padding:20px}.builder-actions .btn{width:100%}}
+    .builder-validation{margin-top:22px;padding:20px;background:#080f1a;border:1px solid var(--line);border-radius:12px}.builder-validation h3{font-size:18px;margin-bottom:6px}.builder-validation p{color:var(--muted);font-size:14px}.builder .field select.invalid,.builder .field input.invalid{border:1px solid #ef4444;border-bottom:3px solid #ef4444;box-shadow:0 2px 0 rgba(239,68,68,.12)}.compatibility-note{display:none;color:#ff7777;font-size:12px;line-height:1.45;margin-top:6px}.compatibility-note.visible{display:block}.builder-validation.has-error{border-color:#ef4444}.builder-validation.is-ok{border-color:#23885b}.builder-validation .btn.secondary{margin-left:0}
     .soft{background:var(--panel2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{display:flex;gap:14px;align-items:flex-start}.num{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#12375d;color:var(--ice);font-weight:900}.step p{font-size:14px;color:var(--muted)}.step strong{display:block;color:var(--white);font-size:16px;margin-bottom:4px}
     .quote-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}.quote-note{background:linear-gradient(145deg,#102c4b,#101827 70%);border:1px solid #1d4e7a;border-radius:14px;padding:28px}.quote-note h3{font-size:23px;margin:10px 0}.quote-note p,.quote-note li{color:var(--muted);font-size:14px}.quote-note ul{padding-left:18px;margin-top:14px}.quote-form{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}.field{margin-bottom:15px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;background:#0a111d;border:1px solid #2a3a50;border-radius:8px;padding:12px;color:white;font:inherit;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}.field textarea{min-height:100px;resize:vertical}.quote-form .btn{width:100%;cursor:pointer;font-size:15px}.fine{font-size:12px;color:var(--muted);margin-top:13px}
     .contact{text-align:center;background:radial-gradient(ellipse at center,#102d50 0%,#080b12 70%)}.contact p{color:var(--muted);max-width:600px;margin:12px auto 24px}.location{display:inline-flex;align-items:center;gap:8px;color:var(--ice);font-size:14px;margin-top:18px}footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--muted);font-size:13px}
@@ -62,15 +63,15 @@
         <div class="field"><label for="buildUso">Qual será o uso principal?</label><select id="buildUso"><option value="Uso geral e trabalho">Uso geral e trabalho</option><option value="Jogos / PC Gamer">Jogos / PC Gamer</option><option value="Estudo e tarefas do dia a dia">Estudo e tarefas do dia a dia</option><option value="Edição e criação de conteúdo">Edição e criação de conteúdo</option></select></div>
         <div class="field"><label for="buildBudget">Orçamento aproximado (opcional)</label><input id="buildBudget" inputmode="numeric" placeholder="Ex.: R$ 3.500"><p class="hint">Informe quanto pretende investir, se já tiver um limite.</p></div>
         <div class="field"><label for="buildCpu">Processador / plataforma</label><select id="buildCpu"><option value="Ryzen 5 5600 (AM4 / DDR4)" data-platform="am4" data-ram="DDR4">AMD Ryzen 5 5600 — AM4 / DDR4</option><option value="Ryzen 5 5600GT (AM4 / DDR4, vídeo integrado)" data-platform="am4" data-ram="DDR4" data-igpu="yes">AMD Ryzen 5 5600GT — AM4 / DDR4</option><option value="Ryzen 5 7600 (AM5 / DDR5, vídeo integrado)" data-platform="am5" data-ram="DDR5" data-igpu="yes">AMD Ryzen 5 7600 — AM5 / DDR5</option><option value="Intel Core i5-12400F (LGA1700 / DDR4)" data-platform="intel1700" data-ram="DDR4">Intel Core i5-12400F — LGA1700 / DDR4</option></select></div>
-        <div class="field"><label for="buildBoard">Placa-mãe compatível com a plataforma</label><select id="buildBoard"></select><p class="hint">As opções mudam conforme o processador escolhido.</p></div>
-        <div class="field"><label for="buildRam">Memória RAM</label><select id="buildRam"><option>16 GB (2x8 GB)</option><option>32 GB (2x16 GB)</option><option>64 GB (2x32 GB)</option></select><p class="hint" id="buildRamHint">Tipo de memória selecionado conforme a plataforma.</p></div>
+        <div class="field"><label for="buildBoard">Placa-mãe</label><select id="buildBoard"><option value="A520M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">A520M — AM4 / DDR4</option><option value="B450M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">B450M — AM4 / DDR4</option><option value="B550M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">B550M — AM4 / DDR4</option><option value="A620M (AM5 / DDR5)" data-socket="am5" data-ram="DDR5">A620M — AM5 / DDR5</option><option value="B650M (AM5 / DDR5)" data-socket="am5" data-ram="DDR5">B650M — AM5 / DDR5</option><option value="H610M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">H610M — LGA1700 / DDR4</option><option value="B660M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">B660M — LGA1700 / DDR4</option><option value="B760M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">B760M — LGA1700 / DDR4</option><option value="B760M (LGA1700 / DDR5)" data-socket="intel1700" data-ram="DDR5">B760M — LGA1700 / DDR5</option></select><p class="compatibility-note" id="boardError" aria-live="polite"></p></div>
+        <div class="field"><label for="buildRam">Memória RAM</label><select id="buildRam"><option value="DDR4 16 GB (2x8 GB)" data-ram="DDR4">DDR4 — 16 GB (2x8 GB)</option><option value="DDR4 32 GB (2x16 GB)" data-ram="DDR4">DDR4 — 32 GB (2x16 GB)</option><option value="DDR4 64 GB (2x32 GB)" data-ram="DDR4">DDR4 — 64 GB (2x32 GB)</option><option value="DDR5 16 GB (2x8 GB)" data-ram="DDR5">DDR5 — 16 GB (2x8 GB)</option><option value="DDR5 32 GB (2x16 GB)" data-ram="DDR5">DDR5 — 32 GB (2x16 GB)</option><option value="DDR5 64 GB (2x32 GB)" data-ram="DDR5">DDR5 — 64 GB (2x32 GB)</option></select><p class="compatibility-note" id="ramError" aria-live="polite"></p></div>
         <div class="field"><label for="buildGpu">Placa de vídeo</label><select id="buildGpu"><option>Sem placa de vídeo dedicada</option><option>GeForce RTX 3050</option><option>GeForce RTX 4060</option><option>Radeon RX 6600</option><option>Radeon RX 7600</option><option>Quero ajuda para escolher</option></select><p class="hint" id="buildGpuHint">A necessidade de placa de vídeo depende do processador e do uso.</p></div>
         <div class="field"><label for="buildStorage">Armazenamento</label><select id="buildStorage"><option>SSD NVMe 500 GB</option><option>SSD NVMe 1 TB</option><option>SSD NVMe 2 TB</option><option>SSD SATA 480/500 GB</option><option>Quero orientação</option></select></div>
         <div class="field"><label for="buildPsu">Fonte</label><select id="buildPsu"><option>Fonte de qualidade a dimensionar</option><option>Quero orientação sobre potência e modelo</option><option>Já tenho uma fonte</option></select></div>
         <div class="field"><label for="buildCase">Gabinete</label><select id="buildCase"><option>Gabinete airflow (boa ventilação)</option><option>Gabinete aquário</option><option>Já tenho gabinete</option><option>Quero ajuda para escolher</option></select></div>
         <div class="field"><label for="buildExtra">Observações (opcional)</label><input id="buildExtra" placeholder="Ex.: já tenho monitor ou algumas peças"></div>
       </div>
-      <div class="builder-summary" aria-live="polite"><h3>Resumo da sua configuração</h3><p id="buildSummary">Selecione os componentes para montar seu pedido de orçamento.</p><div class="builder-actions"><button class="btn whatsapp" type="button" id="sendBuild">Enviar configuração pelo WhatsApp ↗</button><button class="btn secondary" type="button" id="resetBuild">Limpar escolhas</button></div></div>
+      <div class="builder-validation" aria-live="polite"><h3 id="compatibilityTitle">Verificação de compatibilidade</h3><p id="compatibilityStatus">Escolha as peças. Vamos sinalizar incompatibilidades conhecidas.</p><div class="builder-actions"><button class="btn whatsapp" type="button" id="sendBuild">Enviar escolhas pelo WhatsApp ↗</button><button class="btn secondary" type="button" id="resetBuild">Limpar escolhas</button></div></div>
       <p class="builder-warning">Importante: este configurador organiza suas preferências, mas não consulta estoque nem preços em tempo real e não garante compatibilidade completa. A equipe confirma placa-mãe, BIOS, memória, espaço, fonte, gabinete e demais requisitos antes de fechar o orçamento. Peças são cotadas separadamente. Montagem: R$ 200 de mão de obra; montagem gamer: R$ 250, conforme avaliação.</p>
     </div>
   </div></section>
@@ -121,51 +122,71 @@ document.getElementById('quoteForm').addEventListener('submit',function(event){
 (function(){
   const cpu=document.getElementById('buildCpu');
   const board=document.getElementById('buildBoard');
-  const ramHint=document.getElementById('buildRamHint');
+  const ram=document.getElementById('buildRam');
   const gpuHint=document.getElementById('buildGpuHint');
-  const summary=document.getElementById('buildSummary');
+  const validation=document.querySelector('.builder-validation');
+  const status=document.getElementById('compatibilityStatus');
+  const boardError=document.getElementById('boardError');
+  const ramError=document.getElementById('ramError');
   const fields=['buildUso','buildBudget','buildCpu','buildBoard','buildRam','buildGpu','buildStorage','buildPsu','buildCase','buildExtra'];
-  const boardOptions={
-    am4:['A520M (AM4)','B450M (AM4; pode exigir atualização de BIOS)','B550M (AM4)'],
-    am5:['A620M (AM5)','B650M (AM5)'],
-    intel1700:['H610M DDR4 (LGA1700)','B660M DDR4 (LGA1700)','B760M DDR4 (LGA1700)']
-  };
-  function updateBoards(){
-    const selected=cpu.options[cpu.selectedIndex];
-    const platform=selected.dataset.platform;
-    const ram=selected.dataset.ram;
-    board.innerHTML='';
-    boardOptions[platform].forEach(function(name){const opt=document.createElement('option');opt.textContent=name;board.appendChild(opt);});
-    ramHint.textContent='Memória selecionada: '+ram+'. A placa-mãe escolhida também precisa ser da versão '+ram+'.';
-    const hasGpu=selected.dataset.igpu==='yes';
-    gpuHint.textContent=hasGpu?'Este processador possui vídeo integrado; uma placa de vídeo dedicada é opcional, conforme os jogos e programas.':'Confirme a necessidade de placa de vídeo dedicada: este processador não possui vídeo integrado.';
-    updateSummary();
+  function markInvalid(control,note,message){
+    const bad=Boolean(message);
+    control.classList.toggle('invalid',bad);
+    note.textContent=message||'';
+    note.classList.toggle('visible',bad);
   }
-  function updateSummary(){
-    const values=fields.map(function(id){const el=document.getElementById(id);return [id,el?el.value.trim():''];});
-    const labels={'buildUso':'Uso','buildBudget':'Orçamento pretendido','buildCpu':'Processador','buildBoard':'Placa-mãe sugerida','buildRam':'Memória RAM','buildGpu':'Placa de vídeo','buildStorage':'Armazenamento','buildPsu':'Fonte','buildCase':'Gabinete','buildExtra':'Observações'};
-    summary.textContent=values.map(function(pair){return labels[pair[0]]+': '+(pair[1]||'Não informado');}).join(' • ');
+  function checkCompatibility(){
+    const cpuOption=cpu.options[cpu.selectedIndex];
+    const boardOption=board.options[board.selectedIndex];
+    const ramOption=ram.options[ram.selectedIndex];
+    const cpuSocket=cpuOption.dataset.platform;
+    const boardSocket=boardOption.dataset.socket;
+    const boardRam=boardOption.dataset.ram;
+    const selectedRam=ramOption.dataset.ram;
+    const issues=[];
+    const boardProblem=cpuSocket!==boardSocket?'Incompatível: este processador usa '+cpuSocket.toUpperCase()+', mas a placa-mãe selecionada é '+boardSocket.toUpperCase()+'. Escolha uma placa-mãe com o mesmo soquete.':'';
+    const ramProblem=boardRam!==selectedRam?'Incompatível: esta placa-mãe aceita '+boardRam+', mas a memória escolhida é '+selectedRam+'. Selecione memória '+boardRam+'.':'';
+    markInvalid(board,boardError,boardProblem);
+    markInvalid(ram,ramError,ramProblem);
+    if(boardProblem)issues.push(boardProblem);
+    if(ramProblem)issues.push(ramProblem);
+    validation.classList.toggle('has-error',issues.length>0);
+    validation.classList.toggle('is-ok',issues.length===0);
+    document.getElementById('compatibilityTitle').textContent=issues.length?'Incompatibilidade encontrada':'Compatibilidade básica';
+    status.textContent=issues.length?issues.join(' '):'Nenhuma incompatibilidade de soquete ou geração de memória foi identificada nas escolhas atuais. A conferência técnica completa ainda é necessária.';
+    const hasGpu=cpuOption.dataset.igpu==='yes';
+    gpuHint.textContent=hasGpu?'Este processador possui vídeo integrado; placa de vídeo dedicada é opcional, conforme os jogos e programas.':'Este processador não possui vídeo integrado; será necessária uma placa de vídeo dedicada ou outro processador com vídeo integrado para dar imagem.';
+    return issues;
   }
-  fields.forEach(function(id){const el=document.getElementById(id);if(el){el.addEventListener('change',updateSummary);el.addEventListener('input',updateSummary);}});
-  cpu.addEventListener('change',updateBoards);
+  fields.forEach(function(id){
+    const el=document.getElementById(id);
+    if(el){el.addEventListener('change',checkCompatibility);el.addEventListener('input',checkCompatibility);}
+  });
   document.getElementById('sendBuild').addEventListener('click',function(){
-    updateSummary();
-    const textMessage='Olá! Vim pelo configurador da Andre Correa Tech e quero um orçamento para esta configuração:\n\n'+summary.textContent+'\n\nSe possível, gostaria de confirmar compatibilidade, disponibilidade e valores das peças. Sei que os preços e a compatibilidade serão confirmados antes da compra.';
+    const issues=checkCompatibility();
+    if(issues.length){
+      validation.scrollIntoView({behavior:'smooth',block:'center'});
+      return;
+    }
+    const labels={'buildUso':'Uso principal','buildBudget':'Orçamento aproximado','buildCpu':'Processador','buildBoard':'Placa-mãe','buildRam':'Memória RAM','buildGpu':'Placa de vídeo','buildStorage':'Armazenamento','buildPsu':'Fonte','buildCase':'Gabinete','buildExtra':'Observações'};
+    const choices=fields.map(function(id){const el=document.getElementById(id);return labels[id]+': '+(el.value.trim()||'Não informado');}).join('\n');
+    const textMessage='Olá! Vim pelo configurador da Andre Correa Tech e gostaria de um orçamento para estas escolhas:\n\n'+choices+'\n\nPor favor, confirme a compatibilidade completa, disponibilidade e valores antes da compra.';
     window.open('https://wa.me/5521992833089?text='+encodeURIComponent(textMessage),'_blank','noopener');
   });
   document.getElementById('resetBuild').addEventListener('click',function(){
     document.getElementById('buildUso').selectedIndex=0;
     document.getElementById('buildBudget').value='';
     cpu.selectedIndex=0;
-    document.getElementById('buildRam').selectedIndex=0;
+    board.selectedIndex=0;
+    ram.selectedIndex=0;
     document.getElementById('buildGpu').selectedIndex=0;
     document.getElementById('buildStorage').selectedIndex=0;
     document.getElementById('buildPsu').selectedIndex=0;
     document.getElementById('buildCase').selectedIndex=0;
     document.getElementById('buildExtra').value='';
-    updateBoards();
+    checkCompatibility();
   });
-  updateBoards();
+  checkCompatibility();
 })();
 </script>
 </body>
