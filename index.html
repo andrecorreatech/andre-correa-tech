@@ -65,7 +65,7 @@
         <div class="field"><label for="buildCpu">Processador / plataforma</label><select id="buildCpu"><option value="Ryzen 5 5600 (AM4 / DDR4)" data-platform="am4" data-ram="DDR4">AMD Ryzen 5 5600 — AM4 / DDR4</option><option value="Ryzen 5 5600GT (AM4 / DDR4, vídeo integrado)" data-platform="am4" data-ram="DDR4" data-igpu="yes">AMD Ryzen 5 5600GT — AM4 / DDR4</option><option value="Ryzen 5 7600 (AM5 / DDR5, vídeo integrado)" data-platform="am5" data-ram="DDR5" data-igpu="yes">AMD Ryzen 5 7600 — AM5 / DDR5</option><option value="Intel Core i5-12400F (LGA1700 / DDR4)" data-platform="intel1700" data-ram="DDR4">Intel Core i5-12400F — LGA1700 / DDR4</option></select></div>
         <div class="field"><label for="buildBoard">Placa-mãe</label><select id="buildBoard"><option value="A520M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">A520M — AM4 / DDR4</option><option value="B450M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">B450M — AM4 / DDR4</option><option value="B550M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">B550M — AM4 / DDR4</option><option value="A620M (AM5 / DDR5)" data-socket="am5" data-ram="DDR5">A620M — AM5 / DDR5</option><option value="B650M (AM5 / DDR5)" data-socket="am5" data-ram="DDR5">B650M — AM5 / DDR5</option><option value="H610M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">H610M — LGA1700 / DDR4</option><option value="B660M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">B660M — LGA1700 / DDR4</option><option value="B760M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">B760M — LGA1700 / DDR4</option><option value="B760M (LGA1700 / DDR5)" data-socket="intel1700" data-ram="DDR5">B760M — LGA1700 / DDR5</option></select><p class="compatibility-note" id="boardError" aria-live="polite"></p></div>
         <div class="field"><label for="buildRam">Memória RAM</label><select id="buildRam"><option value="DDR4 16 GB (2x8 GB)" data-ram="DDR4">DDR4 — 16 GB (2x8 GB)</option><option value="DDR4 32 GB (2x16 GB)" data-ram="DDR4">DDR4 — 32 GB (2x16 GB)</option><option value="DDR4 64 GB (2x32 GB)" data-ram="DDR4">DDR4 — 64 GB (2x32 GB)</option><option value="DDR5 16 GB (2x8 GB)" data-ram="DDR5">DDR5 — 16 GB (2x8 GB)</option><option value="DDR5 32 GB (2x16 GB)" data-ram="DDR5">DDR5 — 32 GB (2x16 GB)</option><option value="DDR5 64 GB (2x32 GB)" data-ram="DDR5">DDR5 — 64 GB (2x32 GB)</option></select><p class="compatibility-note" id="ramError" aria-live="polite"></p></div>
-        <div class="field"><label for="buildGpu">Placa de vídeo</label><select id="buildGpu"><option>Sem placa de vídeo dedicada</option><option>GeForce RTX 3050</option><option>GeForce RTX 4060</option><option>Radeon RX 6600</option><option>Radeon RX 7600</option><option>Quero ajuda para escolher</option></select><p class="hint" id="buildGpuHint">A necessidade de placa de vídeo depende do processador e do uso.</p></div>
+        <div class="field"><label for="buildGpu">Placa de vídeo</label><select id="buildGpu"><option>Sem placa de vídeo dedicada</option><option>GeForce RTX 3050</option><option>GeForce RTX 4060</option><option>Radeon RX 6600</option><option>Radeon RX 7600</option><option>Quero ajuda para escolher</option></select><p class="hint" id="buildGpuHint">A necessidade de placa de vídeo depende do processador e do uso.</p><p class="compatibility-note" id="gpuError" aria-live="polite"></p></div>
         <div class="field"><label for="buildStorage">Armazenamento</label><select id="buildStorage"><option>SSD NVMe 500 GB</option><option>SSD NVMe 1 TB</option><option>SSD NVMe 2 TB</option><option>SSD SATA 480/500 GB</option><option>Quero orientação</option></select></div>
         <div class="field"><label for="buildPsu">Fonte</label><select id="buildPsu"><option>Fonte de qualidade a dimensionar</option><option>Quero orientação sobre potência e modelo</option><option>Já tenho uma fonte</option></select></div>
         <div class="field"><label for="buildCase">Gabinete</label><select id="buildCase"><option>Gabinete airflow (boa ventilação)</option><option>Gabinete aquário</option><option>Já tenho gabinete</option><option>Quero ajuda para escolher</option></select></div>
@@ -128,6 +128,8 @@ document.getElementById('quoteForm').addEventListener('submit',function(event){
   const status=document.getElementById('compatibilityStatus');
   const boardError=document.getElementById('boardError');
   const ramError=document.getElementById('ramError');
+  const gpu=document.getElementById('buildGpu');
+  const gpuError=document.getElementById('gpuError');
   const fields=['buildUso','buildBudget','buildCpu','buildBoard','buildRam','buildGpu','buildStorage','buildPsu','buildCase','buildExtra'];
   function markInvalid(control,note,message){
     const bad=Boolean(message);
@@ -146,10 +148,13 @@ document.getElementById('quoteForm').addEventListener('submit',function(event){
     const issues=[];
     const boardProblem=cpuSocket!==boardSocket?'Incompatível: este processador usa '+cpuSocket.toUpperCase()+', mas a placa-mãe selecionada é '+boardSocket.toUpperCase()+'. Escolha uma placa-mãe com o mesmo soquete.':'';
     const ramProblem=boardRam!==selectedRam?'Incompatível: esta placa-mãe aceita '+boardRam+', mas a memória escolhida é '+selectedRam+'. Selecione memória '+boardRam+'.':'';
+    const gpuProblem=cpuOption.dataset.igpu!=='yes' && gpu.selectedIndex===0?'Incompatível: este processador não tem vídeo integrado. Escolha uma placa de vídeo dedicada ou um processador com vídeo integrado.':'';
     markInvalid(board,boardError,boardProblem);
     markInvalid(ram,ramError,ramProblem);
+    markInvalid(gpu,gpuError,gpuProblem);
     if(boardProblem)issues.push(boardProblem);
     if(ramProblem)issues.push(ramProblem);
+    if(gpuProblem)issues.push(gpuProblem);
     validation.classList.toggle('has-error',issues.length>0);
     validation.classList.toggle('is-ok',issues.length===0);
     document.getElementById('compatibilityTitle').textContent=issues.length?'Incompatibilidade encontrada':'Compatibilidade básica';
