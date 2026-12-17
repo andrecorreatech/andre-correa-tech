@@ -17,6 +17,7 @@
     .hero{padding:100px 0 88px;background:linear-gradient(90deg,rgba(8,11,18,.97),rgba(8,11,18,.83) 56%,rgba(8,11,18,.55)),url('banner-andre-correa-tech.webp') center/cover no-repeat}.eyebrow{color:var(--ice);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(38px,6vw,66px);line-height:1.08;letter-spacing:-1.8px;max-width:780px;margin:18px 0}.hero h1 span{color:var(--ice)}.hero p{max-width:620px;color:var(--muted);font-size:18px;margin-bottom:28px}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:8px;background:var(--blue);border:1px solid var(--blue);color:white;font-weight:800;transition:.2s}.btn:hover{transform:translateY(-2px);background:#0877db}.btn.secondary{background:transparent;border-color:#47749e;margin-left:10px}.btn.whatsapp{background:var(--green);border-color:var(--green);color:#062c17}.btn.whatsapp:hover{background:#45e17f}
     section{padding:76px 0;scroll-margin-top:80px}.sectionhead{max-width:720px;margin-bottom:32px}.sectionhead h2{font-size:clamp(27px,4vw,36px);line-height:1.2;margin:8px 0 12px}.sectionhead p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:25px;transition:.2s}.card:hover{border-color:#287fc1;transform:translateY(-3px)}.symbol{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#12385d,#0c2038);border:1px solid #24527b;color:var(--ice);margin-bottom:17px;box-shadow:inset 0 0 18px rgba(22,140,255,.08)}.symbol svg{width:27px;height:27px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.card h3{font-size:18px;margin-bottom:8px}.card p{color:var(--muted);font-size:14px}.price{font-size:27px;font-weight:900;margin:12px 0 6px}.price small{font-size:12px;color:var(--muted);font-weight:500}.card .textlink{display:inline-block;margin-top:16px;color:var(--ice);font-weight:800;font-size:14px}
+    .builder{background:linear-gradient(145deg,#0e1a2b,#0b111c);border:1px solid #24527b;border-radius:16px;padding:26px}.builder-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.builder .field{margin:0}.builder .field label{color:var(--white)}.builder .hint{color:var(--muted);font-size:12px;margin-top:5px}.builder-summary{margin-top:22px;padding:20px;background:#080f1a;border:1px solid var(--line);border-radius:12px}.builder-summary h3{font-size:18px;margin-bottom:8px}.builder-summary p{color:var(--muted);font-size:14px}.builder-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.builder .btn{cursor:pointer}.builder-warning{margin-top:14px;color:#b9c8da;font-size:12px}.builder .field select,.builder .field input{width:100%;background:#0a111d;border:1px solid #2a3a50;border-radius:8px;padding:12px;color:white;font:inherit;outline:none}.builder .field select:focus,.builder .field input:focus{border-color:var(--blue)}@media(max-width:760px){.builder-grid{grid-template-columns:1fr}.builder{padding:20px}.builder-actions .btn{width:100%}}
     .soft{background:var(--panel2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{display:flex;gap:14px;align-items:flex-start}.num{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#12375d;color:var(--ice);font-weight:900}.step p{font-size:14px;color:var(--muted)}.step strong{display:block;color:var(--white);font-size:16px;margin-bottom:4px}
     .quote-layout{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:start}.quote-note{background:linear-gradient(145deg,#102c4b,#101827 70%);border:1px solid #1d4e7a;border-radius:14px;padding:28px}.quote-note h3{font-size:23px;margin:10px 0}.quote-note p,.quote-note li{color:var(--muted);font-size:14px}.quote-note ul{padding-left:18px;margin-top:14px}.quote-form{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:26px}.field{margin-bottom:15px}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;background:#0a111d;border:1px solid #2a3a50;border-radius:8px;padding:12px;color:white;font:inherit;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}.field textarea{min-height:100px;resize:vertical}.quote-form .btn{width:100%;cursor:pointer;font-size:15px}.fine{font-size:12px;color:var(--muted);margin-top:13px}
     .contact{text-align:center;background:radial-gradient(ellipse at center,#102d50 0%,#080b12 70%)}.contact p{color:var(--muted);max-width:600px;margin:12px auto 24px}.location{display:inline-flex;align-items:center;gap:8px;color:var(--ice);font-size:14px;margin-top:18px}footer{border-top:1px solid var(--line);padding:24px 0;text-align:center;color:var(--muted);font-size:13px}
@@ -26,7 +27,7 @@
 <body>
 <header><div class="wrap"><nav>
   <a class="brand" href="#inicio">ANDRE CORREA <span>TECH.</span></a>
-  <div class="navlinks"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></div>
+  <div class="navlinks"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#montar-pc">Montar PC</a><a href="#como-funciona">Como funciona</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></div>
 </nav></div></header>
 <main>
   <section class="hero" id="inicio"><div class="wrap">
@@ -52,6 +53,26 @@
       <article class="card"><div class="symbol"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 6.5 3-3 3 3-3 3M4 20l8.5-8.5M13 4l7 7M3 7l4-4 4 4M7 3v8M3 17l4 4 4-4M7 13v8"/></svg></div><h3>Outros problemas</h3><div class="price">Sob avaliação</div><p>Computador lento, não liga, travando ou apresentando erros? Conte o que houve.</p><a class="textlink" href="#orcamento">Descrever problema →</a></article>
     </div>
     <p class="fine">Valores de mão de obra. Peças, licenças e serviços adicionais são cobrados à parte. O valor do diagnóstico é descontado do serviço quando o reparo é aprovado. Garantia de 90 dias nos serviços realizados, com condições apresentadas no orçamento. O diagnóstico e o escopo são confirmados antes da execução.</p>
+  </div></section>
+
+  <section id="montar-pc"><div class="wrap">
+    <div class="sectionhead"><span class="eyebrow">Monte sua configuração</span><h2>Monte seu PC com orientação.</h2><p>Escolha uma base para sua máquina e envie a configuração para avaliarmos compatibilidade, disponibilidade e valores.</p></div>
+    <div class="builder">
+      <div class="builder-grid">
+        <div class="field"><label for="buildUso">Qual será o uso principal?</label><select id="buildUso"><option value="Uso geral e trabalho">Uso geral e trabalho</option><option value="Jogos / PC Gamer">Jogos / PC Gamer</option><option value="Estudo e tarefas do dia a dia">Estudo e tarefas do dia a dia</option><option value="Edição e criação de conteúdo">Edição e criação de conteúdo</option></select></div>
+        <div class="field"><label for="buildBudget">Orçamento aproximado (opcional)</label><input id="buildBudget" inputmode="numeric" placeholder="Ex.: R$ 3.500"><p class="hint">Informe quanto pretende investir, se já tiver um limite.</p></div>
+        <div class="field"><label for="buildCpu">Processador / plataforma</label><select id="buildCpu"><option value="Ryzen 5 5600 (AM4 / DDR4)" data-platform="am4" data-ram="DDR4">AMD Ryzen 5 5600 — AM4 / DDR4</option><option value="Ryzen 5 5600GT (AM4 / DDR4, vídeo integrado)" data-platform="am4" data-ram="DDR4" data-igpu="yes">AMD Ryzen 5 5600GT — AM4 / DDR4</option><option value="Ryzen 5 7600 (AM5 / DDR5)" data-platform="am5" data-ram="DDR5">AMD Ryzen 5 7600 — AM5 / DDR5</option><option value="Intel Core i5-12400F (LGA1700 / DDR4)" data-platform="intel1700" data-ram="DDR4">Intel Core i5-12400F — LGA1700 / DDR4</option></select></div>
+        <div class="field"><label for="buildBoard">Placa-mãe compatível com a plataforma</label><select id="buildBoard"></select><p class="hint">As opções mudam conforme o processador escolhido.</p></div>
+        <div class="field"><label for="buildRam">Memória RAM</label><select id="buildRam"><option>16 GB (2x8 GB)</option><option>32 GB (2x16 GB)</option><option>64 GB (2x32 GB)</option></select><p class="hint" id="buildRamHint">Tipo de memória selecionado conforme a plataforma.</p></div>
+        <div class="field"><label for="buildGpu">Placa de vídeo</label><select id="buildGpu"><option>Sem placa de vídeo dedicada</option><option>GeForce RTX 3050</option><option>GeForce RTX 4060</option><option>Radeon RX 6600</option><option>Radeon RX 7600</option><option>Quero ajuda para escolher</option></select><p class="hint" id="buildGpuHint">A necessidade de placa de vídeo depende do processador e do uso.</p></div>
+        <div class="field"><label for="buildStorage">Armazenamento</label><select id="buildStorage"><option>SSD NVMe 500 GB</option><option>SSD NVMe 1 TB</option><option>SSD NVMe 2 TB</option><option>SSD SATA 480/500 GB</option><option>Quero orientação</option></select></div>
+        <div class="field"><label for="buildPsu">Fonte</label><select id="buildPsu"><option>Fonte de qualidade a dimensionar</option><option>Quero orientação sobre potência e modelo</option><option>Já tenho uma fonte</option></select></div>
+        <div class="field"><label for="buildCase">Gabinete</label><select id="buildCase"><option>Gabinete airflow (boa ventilação)</option><option>Gabinete aquário</option><option>Já tenho gabinete</option><option>Quero ajuda para escolher</option></select></div>
+        <div class="field"><label for="buildExtra">Observações (opcional)</label><input id="buildExtra" placeholder="Ex.: já tenho monitor ou algumas peças"></div>
+      </div>
+      <div class="builder-summary" aria-live="polite"><h3>Resumo da sua configuração</h3><p id="buildSummary">Selecione os componentes para montar seu pedido de orçamento.</p><div class="builder-actions"><button class="btn whatsapp" type="button" id="sendBuild">Enviar configuração pelo WhatsApp ↗</button><button class="btn secondary" type="button" id="resetBuild">Limpar escolhas</button></div></div>
+      <p class="builder-warning">Importante: este configurador organiza suas preferências, mas não consulta estoque nem preços em tempo real e não garante compatibilidade completa. A equipe confirma placa-mãe, BIOS, memória, espaço, fonte, gabinete e demais requisitos antes de fechar o orçamento. Peças são cotadas separadamente. Montagem: R$ 200 de mão de obra; montagem gamer: R$ 250, conforme avaliação.</p>
+    </div>
   </div></section>
 
   <section class="soft" id="como-funciona"><div class="wrap">
@@ -96,6 +117,56 @@ document.getElementById('quoteForm').addEventListener('submit',function(event){
   const mensagem='Olá! Vim pelo site da Andre Correa Tech e gostaria de um orçamento.\n\nNome: '+nome+'\nServiço: '+servico+'\nComputador: '+equipamento+'\nDetalhes: '+problema;
   window.open('https://wa.me/5521992833089?text='+encodeURIComponent(mensagem),'_blank','noopener');
 });
+
+(function(){
+  const cpu=document.getElementById('buildCpu');
+  const board=document.getElementById('buildBoard');
+  const ramHint=document.getElementById('buildRamHint');
+  const gpuHint=document.getElementById('buildGpuHint');
+  const summary=document.getElementById('buildSummary');
+  const fields=['buildUso','buildBudget','buildCpu','buildBoard','buildRam','buildGpu','buildStorage','buildPsu','buildCase','buildExtra'];
+  const boardOptions={
+    am4:['A520M (AM4)','B450M (AM4; pode exigir atualização de BIOS)','B550M (AM4)'],
+    am5:['A620M (AM5)','B650M (AM5)'],
+    intel1700:['H610M DDR4 (LGA1700)','B660M DDR4 (LGA1700)','B760M DDR4 (LGA1700)']
+  };
+  function updateBoards(){
+    const selected=cpu.options[cpu.selectedIndex];
+    const platform=selected.dataset.platform;
+    const ram=selected.dataset.ram;
+    board.innerHTML='';
+    boardOptions[platform].forEach(function(name){const opt=document.createElement('option');opt.textContent=name;board.appendChild(opt);});
+    ramHint.textContent='Memória selecionada: '+ram+'. A placa-mãe escolhida também precisa ser da versão '+ram+'.';
+    const hasGpu=selected.dataset.igpu==='yes';
+    gpuHint.textContent=hasGpu?'Este processador possui vídeo integrado; uma placa de vídeo dedicada é opcional, conforme os jogos e programas.':'Confirme a necessidade de placa de vídeo dedicada: este processador não possui vídeo integrado.';
+    updateSummary();
+  }
+  function updateSummary(){
+    const values=fields.map(function(id){const el=document.getElementById(id);return [id,el?el.value.trim():''];});
+    const labels={'buildUso':'Uso','buildBudget':'Orçamento pretendido','buildCpu':'Processador','buildBoard':'Placa-mãe sugerida','buildRam':'Memória RAM','buildGpu':'Placa de vídeo','buildStorage':'Armazenamento','buildPsu':'Fonte','buildCase':'Gabinete','buildExtra':'Observações'};
+    summary.textContent=values.map(function(pair){return labels[pair[0]]+': '+(pair[1]||'Não informado');}).join(' • ');
+  }
+  fields.forEach(function(id){const el=document.getElementById(id);if(el){el.addEventListener('change',updateSummary);el.addEventListener('input',updateSummary);}});
+  cpu.addEventListener('change',updateBoards);
+  document.getElementById('sendBuild').addEventListener('click',function(){
+    updateSummary();
+    const textMessage='Olá! Vim pelo configurador da Andre Correa Tech e quero um orçamento para esta configuração:\n\n'+summary.textContent+'\n\nSe possível, gostaria de confirmar compatibilidade, disponibilidade e valores das peças. Sei que os preços e a compatibilidade serão confirmados antes da compra.';
+    window.open('https://wa.me/5521992833089?text='+encodeURIComponent(textMessage),'_blank','noopener');
+  });
+  document.getElementById('resetBuild').addEventListener('click',function(){
+    document.getElementById('buildUso').selectedIndex=0;
+    document.getElementById('buildBudget').value='';
+    cpu.selectedIndex=0;
+    document.getElementById('buildRam').selectedIndex=0;
+    document.getElementById('buildGpu').selectedIndex=0;
+    document.getElementById('buildStorage').selectedIndex=0;
+    document.getElementById('buildPsu').selectedIndex=0;
+    document.getElementById('buildCase').selectedIndex=0;
+    document.getElementById('buildExtra').value='';
+    updateBoards();
+  });
+  updateBoards();
+})();
 </script>
 </body>
 </html>
