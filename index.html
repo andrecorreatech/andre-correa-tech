@@ -32,7 +32,8 @@
     .package-dialog h3{font-size:15px;margin:20px 0 8px}.package-dialog ul{padding-left:19px;color:var(--muted);font-size:14px}.package-dialog li{margin:6px 0}.package-payment{padding:13px;background:#0a111d;border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:14px}
     .package-dialog .modal-note{font-size:12px;color:var(--muted);margin-top:14px}.package-dialog .btn{width:100%;margin-top:20px;cursor:pointer}
     @media(max-width:520px){.package-dialog{padding:22px 18px}.package-dialog h2{font-size:23px}}
-\n    @media(max-width:760px){nav{padding:14px 0;align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow-x:auto;gap:18px;white-space:nowrap;padding-bottom:4px}.hero{padding:72px 0}.hero p{font-size:16px}.grid,.steps,.quote-layout{grid-template-columns:1fr}.btn.secondary{margin:12px 0 0}.card{padding:22px}section{padding:60px 0}}
+
+    @media(max-width:760px){nav{padding:14px 0;align-items:flex-start;flex-direction:column}.navlinks{width:100%;overflow-x:auto;gap:18px;white-space:nowrap;padding-bottom:4px}.hero{padding:72px 0}.hero p{font-size:16px}.grid,.steps,.quote-layout{grid-template-columns:1fr}.btn.secondary{margin:12px 0 0}.card{padding:22px}section{padding:60px 0}}
   </style>
 </head>
 <body>
@@ -132,7 +133,8 @@
     <button class="btn whatsapp" type="button" id="approvePackage">Aprovar e continuar pelo WhatsApp ↗</button>
   </div>
 </div>
-\n</main>
+
+</main>
 <footer><div class="wrap">© 2026 Andre Correa Tech · Seu mundo tech em boas mãos!</div></footer>
 <script>
 
@@ -170,7 +172,8 @@
     window.open('https://wa.me/5521992833089?text='+encodeURIComponent(message),'_blank','noopener');
   });
 })();
-\ndocument.getElementById('quoteForm').addEventListener('submit',function(event){
+
+document.getElementById('quoteForm').addEventListener('submit',function(event){
   event.preventDefault();
   const nome=document.getElementById('nome').value.trim();
   const servico=document.getElementById('servico').value;
