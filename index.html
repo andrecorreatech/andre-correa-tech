@@ -39,7 +39,7 @@
 <body>
 <header><div class="wrap"><nav>
   <a class="brand" href="#inicio">ANDRE CORREA <span>TECH.</span></a>
-  <div class="navlinks"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#montar-pc">Montar PC</a><a href="#como-funciona">Como funciona</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></div>
+  <div class="navlinks"><a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="montar-pc.html">Montar PC</a><a href="#como-funciona">Como funciona</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></div>
 </nav></div></header>
 <main>
   <section class="hero" id="inicio"><div class="wrap">
@@ -68,24 +68,9 @@
   </div></section>
 
   <section id="montar-pc"><div class="wrap">
-    <div class="sectionhead"><span class="eyebrow">Monte sua configuração</span><h2>Monte seu PC com orientação.</h2><p>Escolha uma base para sua máquina e envie a configuração para avaliarmos compatibilidade, disponibilidade e valores.</p></div>
-    <div class="builder">
-      <div class="builder-grid">
-        <div class="field"><label for="buildUso">Qual será o uso principal?</label><select id="buildUso"><option value="Uso geral e trabalho">Uso geral e trabalho</option><option value="Jogos / PC Gamer">Jogos / PC Gamer</option><option value="Estudo e tarefas do dia a dia">Estudo e tarefas do dia a dia</option><option value="Edição e criação de conteúdo">Edição e criação de conteúdo</option></select></div>
-        <div class="field"><label for="buildBudget">Orçamento aproximado (opcional)</label><input id="buildBudget" inputmode="numeric" placeholder="Ex.: R$ 3.500"><p class="hint">Informe quanto pretende investir, se já tiver um limite.</p></div>
-        <div class="field"><label for="buildCpu">Processador / plataforma</label><select id="buildCpu"><option value="Ryzen 5 5600GT (AM4 / DDR4, vídeo integrado)" data-platform="am4" data-ram="DDR4" data-igpu="yes">AMD Ryzen 5 5600GT — AM4 / DDR4</option><option value="Ryzen 5 5600 (AM4 / DDR4)" data-platform="am4" data-ram="DDR4">AMD Ryzen 5 5600 — AM4 / DDR4</option><option value="Ryzen 5 7600 (AM5 / DDR5, vídeo integrado)" data-platform="am5" data-ram="DDR5" data-igpu="yes">AMD Ryzen 5 7600 — AM5 / DDR5</option><option value="Intel Core i5-12400F (LGA1700 / DDR4)" data-platform="intel1700" data-ram="DDR4">Intel Core i5-12400F — LGA1700 / DDR4</option></select></div>
-        <div class="field"><label for="buildBoard">Placa-mãe</label><select id="buildBoard"><option value="A520M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">A520M — AM4 / DDR4</option><option value="B450M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">B450M — AM4 / DDR4</option><option value="B550M (AM4 / DDR4)" data-socket="am4" data-ram="DDR4">B550M — AM4 / DDR4</option><option value="A620M (AM5 / DDR5)" data-socket="am5" data-ram="DDR5">A620M — AM5 / DDR5</option><option value="B650M (AM5 / DDR5)" data-socket="am5" data-ram="DDR5">B650M — AM5 / DDR5</option><option value="H610M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">H610M — LGA1700 / DDR4</option><option value="B660M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">B660M — LGA1700 / DDR4</option><option value="B760M (LGA1700 / DDR4)" data-socket="intel1700" data-ram="DDR4">B760M — LGA1700 / DDR4</option><option value="B760M (LGA1700 / DDR5)" data-socket="intel1700" data-ram="DDR5">B760M — LGA1700 / DDR5</option></select><p class="compatibility-note" id="boardError" aria-live="polite"></p></div>
-        <div class="field"><label for="buildRam">Memória RAM</label><select id="buildRam"><option value="DDR4 16 GB (2x8 GB)" data-ram="DDR4">DDR4 — 16 GB (2x8 GB)</option><option value="DDR4 32 GB (2x16 GB)" data-ram="DDR4">DDR4 — 32 GB (2x16 GB)</option><option value="DDR4 64 GB (2x32 GB)" data-ram="DDR4">DDR4 — 64 GB (2x32 GB)</option><option value="DDR5 16 GB (2x8 GB)" data-ram="DDR5">DDR5 — 16 GB (2x8 GB)</option><option value="DDR5 32 GB (2x16 GB)" data-ram="DDR5">DDR5 — 32 GB (2x16 GB)</option><option value="DDR5 64 GB (2x32 GB)" data-ram="DDR5">DDR5 — 64 GB (2x32 GB)</option></select><p class="compatibility-note" id="ramError" aria-live="polite"></p></div>
-        <div class="field"><label for="buildGpu">Placa de vídeo</label><select id="buildGpu"><option>Sem placa de vídeo dedicada</option><option>GeForce RTX 3050</option><option>GeForce RTX 4060</option><option>Radeon RX 6600</option><option>Radeon RX 7600</option><option>Quero ajuda para escolher</option></select><p class="hint" id="buildGpuHint">A necessidade de placa de vídeo depende do processador e do uso.</p><p class="compatibility-note" id="gpuError" aria-live="polite"></p></div>
-        <div class="field"><label for="buildStorage">Armazenamento</label><select id="buildStorage"><option>SSD NVMe 500 GB</option><option>SSD NVMe 1 TB</option><option>SSD NVMe 2 TB</option><option>SSD SATA 480/500 GB</option><option>Quero orientação</option></select></div>
-        <div class="field"><label for="buildPsu">Fonte</label><select id="buildPsu"><option>Fonte de qualidade a dimensionar</option><option>Quero orientação sobre potência e modelo</option><option>Já tenho uma fonte</option></select></div>
-        <div class="field"><label for="buildCase">Gabinete</label><select id="buildCase"><option>Gabinete airflow (boa ventilação)</option><option>Gabinete aquário</option><option>Já tenho gabinete</option><option>Quero ajuda para escolher</option></select></div>
-        <div class="field"><label for="buildExtra">Observações (opcional)</label><input id="buildExtra" placeholder="Ex.: já tenho monitor ou algumas peças"></div>
-      </div>
-      <div class="builder-validation" aria-live="polite"><h3 id="compatibilityTitle">Verificação de compatibilidade</h3><p id="compatibilityStatus">Escolha as peças. Vamos sinalizar incompatibilidades conhecidas.</p><div class="builder-actions"><button class="btn whatsapp" type="button" id="sendBuild">Enviar escolhas pelo WhatsApp ↗</button><button class="btn secondary" type="button" id="resetBuild">Limpar escolhas</button></div></div>
-      <p class="builder-warning">Importante: este configurador organiza suas preferências, mas não consulta estoque nem preços em tempo real e não garante compatibilidade completa. A equipe confirma placa-mãe, BIOS, memória, espaço, fonte, gabinete e demais requisitos antes de fechar o orçamento. Peças são cotadas separadamente. Montagem de PC: R$ 200 de mão de obra. Serviços adicionais são avaliados e informados no orçamento.</p>
-    </div>
-  </div></section>
+  <div class="sectionhead"><span class="eyebrow">Monte sua configuração</span><h2>Montando um computador?</h2><p>Use nosso configurador em uma página própria para escolher componentes e conferir alertas básicos de compatibilidade.</p></div>
+  <a class="btn" href="montar-pc.html">Abrir configurador de PC ↗</a>
+</div></section>
 
   <section class="soft" id="como-funciona"><div class="wrap">
     <div class="sectionhead"><span class="eyebrow">Simples e transparente</span><h2>Como funciona o atendimento?</h2><p>Sem surpresa e sem empurrar peça. Você sabe o que será feito e quanto vai custar antes de autorizar.</p></div>
